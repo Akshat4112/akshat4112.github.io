@@ -1,22 +1,30 @@
-"""Check that the dated Now snapshot renders in both site languages."""
+"""Check that old Now URLs take readers to the bilingual About sections."""
 
 from pathlib import Path
 
-from check_privacy_routes import PageMetadata
+from check_navigation_accessibility import Document
 
 
-def check(path: Path, language: str, title: str, body: str) -> None:
-    if not path.is_file():
-        raise SystemExit(f"Now route missing: {path}")
-    source = path.read_text(encoding="utf-8")
-    page = PageMetadata()
-    page.feed(source)
-    if page.language != language or title not in page.title or body not in source:
-        raise SystemExit(f"Incorrect Now page at {path}: lang={page.language!r}, title={page.title!r}")
+def main() -> None:
+    root = Path(__file__).resolve().parents[1] / "public"
+    for language, prefix, heading in (("en", "", "Currently"), ("de", "/de", "Aktuell")):
+        local = root / language if prefix else root
+        destination = f"{prefix}/about/#currently"
+        legacy = Document(local / "now/index.html")
+        assert any(node.tag == "html" and node.attrs.get("lang") == language
+                   for node in legacy.root.descendants())
+        assert any(node.attrs.get("http-equiv") == "refresh"
+                   and node.attrs.get("content") == f"0; url={destination}"
+                   for node in legacy.root.descendants())
+        assert any(node.tag == "a" and node.attrs.get("href") == destination
+                   for node in legacy.root.descendants())
+
+        about = Document(local / "about/index.html")
+        assert any(node.tag == "h2" and node.attrs.get("id") == "currently"
+                   and node.text().rstrip("#") == heading
+                   for node in about.root.descendants())
+    print("Both legacy Now routes lead to their localized Currently section.")
 
 
 if __name__ == "__main__":
-    output = Path("public")
-    check(output / "now/index.html", "en", "Now | Akshat Gupta", "Updated 18 November 2026")
-    check(output / "de/now/index.html", "de", "Aktuell | Akshat Gupta", "Aktualisiert am 18. November 2026")
-    print("English and German Now pages render independently.")
+    main()

@@ -172,3 +172,23 @@ test('pending consent waits for acceptance before loading analytics or recording
   assert.equal(browser.scripts().length, 1);
   assert.deepEqual(browser.events().map(event => event[1]), ['article_read_75']);
 });
+
+test('opening the on-site CV reports a view-link click only after consent', () => {
+  for (const consent of ['accepted', 'rejected']) {
+    const browser = page({ path: '/de/about/', isPost: false, language: 'de', consent });
+    const link = element('a');
+    link.setAttribute('href', '/de/cv/');
+    link.setAttribute('data-cv-link', '');
+    link.closest = () => null;
+    browser.document.dispatchEvent({ type: 'click', target: { closest: () => link } });
+    const events = browser.events();
+    if (consent === 'rejected') {
+      assert.deepEqual(events, []);
+    } else {
+      assert.equal(events.length, 1);
+      assert.equal(events[0][1], 'download_cv');
+      assert.equal(events[0][2].cv_action, 'site_view_link');
+      assert.equal(events[0][2].site_language, 'de');
+    }
+  }
+});

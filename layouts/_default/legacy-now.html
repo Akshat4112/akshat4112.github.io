@@ -1,0 +1,15 @@
+{{- $destination := printf "%s#currently" (site.GetPage "/about").RelPermalink -}}
+<!doctype html>
+<html lang="{{ .Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ .Title }} | {{ site.Title }}</title>
+  <link rel="canonical" href="{{ $destination | absURL }}">
+  <meta http-equiv="refresh" content="0; url={{ $destination }}">
+</head>
+<body>
+  <p><a href="{{ $destination }}">{{ i18n "currently_on_about" }}</a></p>
+</body>
+</html>

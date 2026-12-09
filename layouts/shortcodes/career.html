@@ -1,0 +1,2 @@
+{{- $career := resources.Get (printf "profile/career.%s.md" .Page.Lang) -}}
+{{- .Page.RenderString (dict "display" "block") $career.Content -}}

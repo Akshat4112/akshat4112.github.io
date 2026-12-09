@@ -1,6 +1,5 @@
 {{- define "main" }}
 {{- $copy := index site.Data.portfolio .Lang }}
-{{- $paragraphs := split $copy.bio "\n\n" }}
 <div class="portfolio-home">
   <header class="personal-intro" aria-labelledby="intro-title">
     <h1 class="intro-role" id="intro-title">{{ $copy.role }}</h1>
@@ -10,14 +9,19 @@
       {{- end }}
       <p class="intro-location">{{ $copy.location }}</p>
     </div>
-    <p class="intro-opening">{{ index $paragraphs 0 | markdownify }} <a class="intro-work-link" href="{{ "work/" | relLangURL }}">{{ $copy.workJump }}</a></p>
-    <nav class="intro-links" aria-label="{{ $copy.profileLabel }}">
-      <a href="https://github.com/Akshat4112">GitHub</a>
-      <a href="https://www.linkedin.com/in/akshat-rg/">LinkedIn</a>
-      <a href="https://huggingface.co/Akshat4112">Hugging Face</a>
-      <a href="mailto:akshat41121995@gmail.com">{{ $copy.email }}</a>
-    </nav>
-    <div class="intro-bio">{{ delimit (after 1 $paragraphs) "\n\n" | markdownify }}</div>
+    <p class="intro-opening">{{ $copy.intro | markdownify }}</p>
+    <div class="intro-actions">
+      <a class="intro-work-link" href="{{ "work/" | relLangURL }}">{{ $copy.workJump }}</a>
+      {{ partial "cv_link.html" . }}
+    </div>
+    <section class="intro-selected" aria-labelledby="selected-work-title">
+      <h2 id="selected-work-title">{{ $copy.selectedLabel }}</h2>
+      <ul>
+        {{- range $copy.selected }}
+        <li><a href="{{ if eq .language "en" }}{{ .path | relURL }}{{ else }}{{ .path | relLangURL }}{{ end }}"{{ with .language }} hreflang="{{ . }}"{{ end }}>{{ .name }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
   </header>
 </div>
 {{- end }}

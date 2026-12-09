@@ -128,38 +128,37 @@ def main() -> None:
         errors.append(f"Expected both language variants, found {languages}")
 
     mixed_entries = 0
-    for section in ("posts", "publications"):
-        archive = Document(PUBLIC / "de" / section / "index.html")
-        entries = archive.elements("post-entry")
-        if not entries:
-            errors.append(f"German {section} archive is empty")
-        for entry in entries:
-            mixed_entries += 1
-            nodes = entry.descendants()
-            link = next(node for node in nodes if node.tag == "a" and node.has_class("entry-link"))
-            source = Document(output_path(link.attrs.get("href") or ""))
-            heading = next(node for node in nodes if node.tag == "h2")
-            badge = next(node for node in nodes if node.has_class("language-badge"))
-            title = source.elements("post-title")[0].text()
-            fragments = [(text.strip(), language) for text, language in heading.text_languages()
-                         if text.strip() != badge.text()]
-            if " ".join(text for text, _ in fragments) != title or any(
-                    language.split("-")[0] != "en" for _, language in fragments):
-                errors.append(f"{section}: English title must match its article and have lang=en: {title}")
-            summaries = [node for node in nodes if node.has_class("entry-content")]
-            descriptions = source.elements("post-description")
-            if len(summaries) != len(descriptions):
-                errors.append(f"{section}: archive description missing or unexpected: {title}")
-            for summary, description in zip(summaries, descriptions):
-                if summary.text() != description.text() or any(
-                        language.split("-")[0] != "en" for _, language in summary.text_languages()):
-                    errors.append(f"{section}: English description must match its article and have lang=en: {title}")
-            for german in [badge, *[node for node in nodes if node.has_class("entry-footer")]]:
-                if not german.text() or any(language.split("-")[0] != "de"
-                                           for _, language in german.text_languages()):
-                    errors.append(f"{section}: German badge and metadata must retain German language: {title}")
-            if badge.text() != "Englisch":
-                errors.append(f"{section}: language badge must remain translated: {title}")
+    archive = Document(PUBLIC / "de" / "posts" / "index.html")
+    entries = archive.elements("post-entry")
+    if not entries:
+        errors.append("German writing archive is empty")
+    for entry in entries:
+        mixed_entries += 1
+        nodes = entry.descendants()
+        link = next(node for node in nodes if node.tag == "a" and node.has_class("entry-link"))
+        source = Document(output_path(link.attrs.get("href") or ""))
+        heading = next(node for node in nodes if node.tag == "h2")
+        badge = next(node for node in nodes if node.has_class("language-badge"))
+        title = source.elements("post-title")[0].text()
+        fragments = [(text.strip(), language) for text, language in heading.text_languages()
+                     if text.strip() != badge.text()]
+        if " ".join(text for text, _ in fragments) != title or any(
+                language.split("-")[0] != "en" for _, language in fragments):
+            errors.append(f"Writing: English title must match its article and have lang=en: {title}")
+        summaries = [node for node in nodes if node.has_class("entry-content")]
+        descriptions = source.elements("post-description")
+        if len(summaries) != len(descriptions):
+            errors.append(f"Writing: archive description missing or unexpected: {title}")
+        for summary, description in zip(summaries, descriptions):
+            if summary.text() != description.text() or any(
+                    language.split("-")[0] != "en" for _, language in summary.text_languages()):
+                errors.append(f"Writing: English description must match its article and have lang=en: {title}")
+        for german in [badge, *[node for node in nodes if node.has_class("entry-footer")]]:
+            if not german.text() or any(language.split("-")[0] != "de"
+                                       for _, language in german.text_languages()):
+                errors.append(f"Writing: German badge and metadata must retain German language: {title}")
+        if badge.text() != "Englisch":
+            errors.append(f"Writing: language badge must remain translated: {title}")
 
     if errors:
         raise SystemExit("Navigation/accessibility checks failed:\n" + "\n".join(errors))

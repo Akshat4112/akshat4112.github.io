@@ -1,0 +1,14 @@
+{{- $english := index (where .Sites "Language.Lang" "en") 0 }}
+<section class="featured-writing" aria-labelledby="featured-writing-title">
+  <h2 id="featured-writing-title">{{ i18n "featured_articles" }}</h2>
+  <ul>
+    {{- range site.Data.featured_writing }}
+    {{- $article := $english.GetPage (printf "/posts/%s" .) }}
+    {{- if not $article }}{{ errorf "Featured article %q is missing" . }}{{ end }}
+    <li>
+      <a href="{{ $article.RelPermalink }}"{{ if eq $.Lang "de" }} lang="en" hreflang="en"{{ end }}>{{ $article.Title }}</a>
+      {{- if eq $.Lang "de" }} <span class="language-badge">{{ i18n "english_language" }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>

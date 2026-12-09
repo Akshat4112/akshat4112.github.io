@@ -18,14 +18,11 @@ languages:
         - name: Work
           url: /work/
           weight: 5
-        - name: Now
-          url: /now/
-          weight: 8
-        - name: Writing
-          url: /posts/
-          weight: 10
         - name: Research
           url: /publications/
+          weight: 10
+        - name: Writing
+          url: /posts/
           weight: 15
         - name: About
           url: /about/
@@ -42,14 +39,11 @@ languages:
         - name: Projekte
           url: /work/
           weight: 5
-        - name: Aktuell
-          url: /now/
-          weight: 8
-        - name: Artikel
-          url: /posts/
-          weight: 10
         - name: Forschung
           url: /publications/
+          weight: 10
+        - name: Artikel
+          url: /posts/
           weight: 15
         - name: Über mich
           url: /about/

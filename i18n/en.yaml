@@ -21,3 +21,18 @@
 
 - id: return_home
   translation: "Return home"
+
+- id: view_cv
+  translation: "View CV"
+
+- id: currently_on_about
+  translation: "See what I’m working on"
+
+- id: featured_articles
+  translation: "Featured articles"
+
+- id: footer_links
+  translation: "Contact and privacy"
+
+- id: email_link
+  translation: "Email"

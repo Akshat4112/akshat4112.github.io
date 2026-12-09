@@ -1,30 +1,34 @@
 ---
 title: "Work"
-description: "Akshat Gupta’s professional AI work, public applications, research prototypes, and open datasets."
+description: "Open-source applications and datasets by Akshat Gupta."
 hideMeta: true
 ShowBreadCrumbs: false
 disableShare: true
 ---
 
-I work on applied AI in finance and insurance and build tools and research prototypes in public.
+## PDF Tools
 
-## Applied AI
+I built a browser app for organising, reading, and converting PDFs. It processes selected files on the device. I wrote about how I test the exported files independently in the browser workflow.
 
-- **Document AI for finance and insurance** — At additiv I build document workflows with OCR, retrieval, structured extraction, validation and human review. [Professional experience](/about/#experience)
-- **FinPlainLM** — A public preference dataset for financial plain-language explanations with supervised fine-tuning and direct preference optimisation splits. [Dataset card](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset)
-
-## Public applications
-
-- **PDF Tools** — A browser application for PDF tasks that processes selected documents on the device. Loading the application still connects to GitHub Pages. [Open the app](https://akshat4112.github.io/pdf-tools/) · [Source code](https://github.com/Akshat4112/pdf-tools) · [Export-validation case study](/posts/pdf-tools-output-validation/)
-- **ImmoPilot DE** — Explore and compare property-purchase and financing scenarios in Germany. [Open the app](https://akshat4112.github.io/immopilot-de/) · [Source code](https://github.com/Akshat4112/immopilot-de)
-- **NettoPilot DE** — A German salary calculator and job-offer comparison project. [Open the app](https://akshat4112.github.io/nettopilot-de/) · [Source code](https://github.com/Akshat4112/nettopilot-de)
+[Open PDF Tools](https://akshat4112.github.io/pdf-tools/) · [Source code](https://github.com/Akshat4112/pdf-tools) · [Export-validation case study](/posts/pdf-tools-output-validation/)
 
 ![PDF Tools homepage with links to its PDF workflows and a local-processing notice](/projects/pdf-tools-home.jpg)
 
-## Research and prototypes
+## ImmoPilot DE
 
-- **GlyphNet** — Co-authored research on detecting lookalike phishing domains from rendered text. [Project page](https://akshat4112.github.io/Glyphnet/) · [Paper](https://arxiv.org/abs/2306.10392) · [Code](https://github.com/Akshat4112/Glyphnet) · [Public dataset](https://huggingface.co/datasets/Akshat4112/Glyphnet)
-- **SpeakerDiff** — A research prototype exploring diffusion-generated speaker embeddings for voice anonymisation. The full conversion pipeline still needs privacy evaluation. [Code and experiments](https://github.com/Akshat4112/speaker-diffusion) · [Writing on speaker anonymisation](/posts/speaker-anonymization/)
+I built a calculator for comparing property-purchase and financing scenarios in Germany. It supports saved scenarios and lets you explore how different repayment schedules affect the comparison.
+
+[Open ImmoPilot DE](https://akshat4112.github.io/immopilot-de/) · [Source code](https://github.com/Akshat4112/immopilot-de)
+
+## NettoPilot DE
+
+I’m developing a German salary calculator and job-offer comparison tool. The current build is available as a live preview.
+
+[Open NettoPilot DE](https://akshat4112.github.io/nettopilot-de/) · [Source code](https://github.com/Akshat4112/nettopilot-de)
+
+## FinPlainLM
+
+I published a preference dataset for financial plain-language explanations, with supervised fine-tuning and direct preference optimisation splits. [Dataset card](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset)
 
 ## More open-source work
 

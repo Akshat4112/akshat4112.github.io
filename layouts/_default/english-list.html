@@ -13,6 +13,9 @@
 {{- $englishSite := index (where .Sites "Language.Lang" "en") 0 }}
 {{- $sourceSection := .Params.sourceSection }}
 {{- $pages := where $englishSite.RegularPages "Section" $sourceSection }}
+{{- if eq $sourceSection "posts" }}
+{{- partial "featured_writing.html" . }}
+{{- end }}
 <div class="english-content-list">
   {{- range $pages.ByDate.Reverse }}
   <article class="post-entry">
