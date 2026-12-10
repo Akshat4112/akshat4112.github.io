@@ -72,7 +72,7 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
 .personal-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 180px;
-  grid-template-areas: "role aside" "opening aside" "profiles aside" "bio aside";
+  grid-template-areas: "role aside" "opening aside" "actions aside" "selected aside";
   gap: 10px 48px;
   align-items: start;
   padding: 56px 0 36px;
@@ -88,23 +88,40 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
   text-transform: uppercase;
 }
 
-.intro-opening,
-.intro-bio {
+.intro-opening {
+  grid-area: opening;
   max-width: 42rem;
   color: var(--content);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   line-height: 1.72;
 }
 
-.intro-opening { grid-area: opening; font-size: 1.0625rem; }
-.intro-bio { grid-area: bio; margin-top: 14px; }
-.intro-bio p + p { margin-top: 1em; }
-.intro-opening a, .intro-bio a { color: var(--accent); text-decoration: underline; text-underline-offset: .17em; }
-.intro-work-link { font-weight: 600; white-space: nowrap; }
+.intro-opening a, .intro-selected a, .featured-writing a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
 
-.intro-links { grid-area: profiles; display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 2px; }
-.intro-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-size: 14px; font-weight: 600; }
-.intro-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.intro-actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.intro-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  color: var(--accent);
+  font-weight: 600;
+}
+.intro-actions .intro-work-link { background: var(--accent-soft); }
+.intro-actions a:hover { text-decoration: underline; text-underline-offset: .17em; }
+.intro-selected { grid-area: selected; margin-top: 16px; }
+.intro-selected h2, .featured-writing h2 { font-size: 1rem; font-weight: 650; }
+.intro-selected ul { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 4px; list-style: none; }
+.intro-selected a { display: inline-flex; align-items: center; min-height: 44px; }
+.featured-writing { margin: 0 0 30px; padding: 16px 18px; border-inline-start: 3px solid var(--accent); background: var(--accent-soft); }
+.featured-writing ul { padding-inline-start: 20px; margin-top: 6px; }
+.featured-writing li + li { margin-top: 6px; }
 
 .intro-aside { grid-area: aside; }
 
@@ -179,9 +196,9 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
 }
 .footer > span { margin: 0; }
 .footer-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; }
-.footer .analytics-footer-link,
+.footer .footer-actions a,
 .footer .analytics-settings { margin: 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; text-decoration: none; }
-.footer .analytics-footer-link:hover,
+.footer .footer-actions a:hover,
 .footer .analytics-settings:hover { color: var(--primary); text-decoration: underline; text-underline-offset: .17em; }
 a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset: 4px; }
 
@@ -196,7 +213,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, va
   .personal-intro {
     grid-template-columns: 66px minmax(0, 1fr);
     grid-template-rows: auto auto auto auto auto;
-    grid-template-areas: "portrait role" "portrait location" "opening opening" "profiles profiles" "bio bio";
+    grid-template-areas: "portrait role" "portrait location" "opening opening" "actions actions" "selected selected";
     gap: 6px 16px;
     padding: 32px 0;
   }
@@ -205,8 +222,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, va
   .intro-portrait { grid-area: portrait; border-radius: 8px; }
   .intro-aside .intro-location { grid-area: location; margin-block-start: 0; text-align: start; }
   .portfolio-home .intro-opening { margin-top: 12px; }
-  .intro-bio { margin-top: 10px; }
-  .intro-links { margin-top: 6px; gap: 4px 18px; }
+  .intro-actions { margin-top: 6px; }
   .footer { flex-direction: column; justify-content: center; gap: 4px; }
   .footer-actions { justify-content: center; gap: 4px 20px; }
 }
@@ -214,6 +230,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, va
 @media (max-width: 480px) {
   .nav { line-height: 52px; }
   .logo, #menu { margin-inline: 10px; }
+  .personal-intro { padding-block: 24px; }
+  .intro-opening { font-size: 1rem; line-height: 1.55; }
+  .intro-actions a { padding-inline: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

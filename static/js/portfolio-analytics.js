@@ -85,7 +85,7 @@
   function classify(link) {
     var href = link.getAttribute('href') || '';
     if (href.indexOf('mailto:') === 0) return 'contact_click';
-    if (href.indexOf('drive.google.com/file/') !== -1) return 'download_cv';
+    if (link.hasAttribute('data-cv-link')) return 'download_cv';
     if (link.hasAttribute('data-language-option')) return 'language_switch';
     if (href.indexOf('github.com/') !== -1) return 'github_click';
     if (href.indexOf('linkedin.com/') !== -1) return 'linkedin_click';
@@ -112,7 +112,7 @@
       details.project_name = entry && entry.querySelector('h3') ? entry.querySelector('h3').textContent.trim().slice(0, 100) : 'project';
     }
     if (name === 'outbound_link') details.destination_host = link.hostname;
-    if (name === 'download_cv') details.cv_action = 'external_view_link';
+    if (name === 'download_cv') details.cv_action = 'site_view_link';
     // No email addresses, full URLs, query strings, free-form visitor input or PII in events.
     send(name, details);
   }

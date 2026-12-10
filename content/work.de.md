@@ -1,30 +1,34 @@
 ---
 title: "Projekte"
-description: "Berufliche KI-Projekte, öffentliche Anwendungen, Forschungsprototypen und offene Datensätze von Akshat Gupta."
+description: "Open-Source-Anwendungen und öffentliche Datensätze von Akshat Gupta."
 hideMeta: true
 ShowBreadCrumbs: false
 disableShare: true
 ---
 
-Ich arbeite an angewandter KI für Finanz- und Versicherungsanwendungen und entwickle öffentliche Werkzeuge und Forschungsprototypen.
+## PDF Tools
 
-## Angewandte KI
+Ich habe eine Browser-Anwendung zum Organisieren, Lesen und Konvertieren von PDFs entwickelt. Sie verarbeitet ausgewählte Dateien auf dem Gerät. In der Fallstudie beschreibe ich, wie ich die exportierten Dateien im Browser-Workflow unabhängig prüfe.
 
-- **KI für Finanz- und Versicherungsdokumente** — Bei additiv entwickle ich Dokumenten-Workflows mit OCR, Retrieval, strukturierter Extraktion, Validierung und menschlicher Prüfung. [Berufserfahrung](/de/about/#berufserfahrung)
-- **FinPlainLM** — Ein öffentlicher Präferenzdatensatz für verständliche Finanztexte mit Teilmengen für Supervised Fine-Tuning und Direct Preference Optimization. [Datensatzbeschreibung (Englisch)](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset)
-
-## Öffentliche Anwendungen
-
-- **PDF Tools** — Eine Browser-Anwendung für PDF-Aufgaben, die ausgewählte Dokumente lokal verarbeitet. Zum Laden der Anwendung wird weiterhin GitHub Pages kontaktiert. [Anwendung öffnen](https://akshat4112.github.io/pdf-tools/) · [Quellcode](https://github.com/Akshat4112/pdf-tools) · [Fallstudie zur Exportprüfung (Englisch)](/posts/pdf-tools-output-validation/)
-- **ImmoPilot DE** — Szenarien für Immobilienkauf und Finanzierung in Deutschland untersuchen und vergleichen. [Anwendung öffnen](https://akshat4112.github.io/immopilot-de/) · [Quellcode](https://github.com/Akshat4112/immopilot-de)
-- **NettoPilot DE** — Ein Projekt zur Gehaltsberechnung und zum Vergleich von Stellenangeboten in Deutschland. [Anwendung öffnen](https://akshat4112.github.io/nettopilot-de/) · [Quellcode](https://github.com/Akshat4112/nettopilot-de)
+[PDF Tools öffnen](https://akshat4112.github.io/pdf-tools/) · [Quellcode](https://github.com/Akshat4112/pdf-tools) · [Fallstudie zur Exportprüfung (Englisch)](/posts/pdf-tools-output-validation/)
 
 ![Startseite von PDF Tools mit Links zu PDF-Werkzeugen und einem Hinweis zur lokalen Verarbeitung](/projects/pdf-tools-home.jpg)
 
-## Forschung und Prototypen
+## ImmoPilot DE
 
-- **GlyphNet** — Forschungsarbeit zur Erkennung täuschend ähnlicher Phishing-Domains anhand gerenderter Texte. [Projektseite (Englisch)](https://akshat4112.github.io/Glyphnet/) · [Paper](https://arxiv.org/abs/2306.10392) · [Code](https://github.com/Akshat4112/Glyphnet) · [Öffentlicher Datensatz](https://huggingface.co/datasets/Akshat4112/Glyphnet)
-- **SpeakerDiff** — Ein Forschungsprototyp zur Stimmanonymisierung mit Sprecher-Embeddings aus Diffusionsmodellen. Der Schutz der Identität muss noch für das gesamte Konvertierungssystem evaluiert werden. [Code und Experimente](https://github.com/Akshat4112/speaker-diffusion) · [Artikel zur Stimmanonymisierung (Englisch)](/posts/speaker-anonymization/)
+Ich habe einen Rechner entwickelt, mit dem sich Immobilienkauf und Finanzierung in Deutschland vergleichen lassen. Szenarien lassen sich speichern, und verschiedene Tilgungsverläufe können direkt verglichen werden.
+
+[ImmoPilot DE öffnen](https://akshat4112.github.io/immopilot-de/) · [Quellcode](https://github.com/Akshat4112/immopilot-de)
+
+## NettoPilot DE
+
+Ich entwickle einen Gehaltsrechner und einen Vergleich für Stellenangebote in Deutschland. Der aktuelle Stand ist als Online-Vorschau verfügbar.
+
+[NettoPilot DE öffnen](https://akshat4112.github.io/nettopilot-de/) · [Quellcode](https://github.com/Akshat4112/nettopilot-de)
+
+## FinPlainLM
+
+Ich habe einen Präferenzdatensatz für verständliche Finanztexte veröffentlicht. Er enthält Teilmengen für Supervised Fine-Tuning und Direct Preference Optimization. [Datensatzbeschreibung (Englisch)](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset)
 
 ## Weitere Open-Source-Projekte
 

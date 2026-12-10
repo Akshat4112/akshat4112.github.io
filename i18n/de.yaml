@@ -24,3 +24,18 @@
 
 - id: return_home
   translation: "Zur Startseite"
+
+- id: view_cv
+  translation: "Lebenslauf"
+
+- id: currently_on_about
+  translation: "Zu meinen aktuellen Schwerpunkten"
+
+- id: featured_articles
+  translation: "Ausgewählte Artikel"
+
+- id: footer_links
+  translation: "Kontakt und Datenschutz"
+
+- id: email_link
+  translation: "E-Mail"

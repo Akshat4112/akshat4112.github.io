@@ -46,6 +46,9 @@
 {{- end }}
 
 {{- $paginator := .Paginate $pages.ByDate.Reverse }}
+{{- if eq $paginator.PageNumber 1 }}
+{{- partial "featured_writing.html" . }}
+{{- end }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
 {{- partial "home_info.html" . }}
