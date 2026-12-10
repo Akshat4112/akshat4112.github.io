@@ -13,20 +13,9 @@ en:
     During that period, I also co-authored [GlyphNet](https://akshat4112.github.io/Glyphnet/), which treats lookalike web-domain detection as a visual recognition problem. The work was accepted at the 2023 [AAAI Workshop](https://aics.site/AICS2023/program.html) on Artificial Intelligence for Cyber Security, and the [paper](https://arxiv.org/abs/2306.10392), [code](https://github.com/Akshat4112/Glyphnet), and [dataset](https://huggingface.co/datasets/Akshat4112/Glyphnet) are publicly available.
 
     Before moving to Germany, I worked in India at [Quantiphi](https://quantiphi.com/), [Scanta](https://www.linkedin.com/company/scanta), and [Mobile Programming](https://www.mobileprogramming.com/). Those roles took me through machine translation, medical text analysis, and speech processing. I still develop an open-source [speaker diarisation project](https://github.com/Akshat4112/unsupervised-speaker-diarization), continuing that interest in understanding who spoke when.
-
-    My foundation was a B.Tech. in Computer Science from [Dr. A.P.J. Abdul Kalam Technical University](https://aktu.ac.in/). My final-year project used deep learning to tag product catalogues; other student projects included [School ERP](https://github.com/Akshat4112/school-erp), which remains on GitHub. Away from the keyboard, I enjoy table tennis, chess, cycling, and following financial markets.
   portraitAlt: Portrait of Akshat Gupta
   location: Stuttgart, Germany
   workJump: See my work
-  selectedLabel: Selected work
-  selected:
-    - name: PDF Tools
-      path: work/#pdf-tools
-    - name: GlyphNet
-      path: publications/#glyphnet
-    - name: LLM evaluation
-      path: posts/evaluating-llms/
-      language: en
 de:
   role: Ingenieur für angewandte KI · Forscher
   intro: Ich bin KI-Ingenieur und lebe in Stuttgart. Bei [additiv](https://additiv.com/) entwickle ich Multi-Agenten-Systeme für dokumentenbasierte Abläufe in regulierten Branchen, vor allem im Versicherungs- und Kreditgeschäft.
@@ -42,17 +31,6 @@ de:
     In dieser Zeit war ich auch Mitautor von [GlyphNet](https://akshat4112.github.io/Glyphnet/). Darin behandeln wir die Erkennung täuschend ähnlicher Domainnamen als Problem der Bilderkennung. Die Arbeit wurde beim [AAAI-Workshop](https://aics.site/AICS2023/program.html) für KI in der Cybersicherheit 2023 angenommen. [Artikel](https://arxiv.org/abs/2306.10392), [Quellcode](https://github.com/Akshat4112/Glyphnet) und [Datensatz](https://huggingface.co/datasets/Akshat4112/Glyphnet) sind öffentlich zugänglich.
 
     Bevor ich nach Deutschland zog, arbeitete ich in Indien bei [Quantiphi](https://quantiphi.com/), [Scanta](https://www.linkedin.com/company/scanta) und [Mobile Programming](https://www.mobileprogramming.com/). Diese Stationen führten mich von maschineller Übersetzung und medizinischer Textanalyse zur Verarbeitung gesprochener Sprache. Mein Open-Source-Projekt zur [Sprecherdiarisierung](https://github.com/Akshat4112/unsupervised-speaker-diarization) knüpft daran an: Wer hat in einer Aufnahme wann gesprochen?
-
-    Die Grundlage dafür war mein B.Tech. in Informatik an der [Dr. A.P.J. Abdul Kalam Technical University](https://aktu.ac.in/). In meinem Abschlussprojekt nutzte ich Deep Learning, um Produktkataloge automatisch zu verschlagworten. Ein anderes Projekt aus dem Studium, [School ERP](https://github.com/Akshat4112/school-erp), ist weiterhin auf GitHub zu finden. Abseits der Tastatur spiele ich Tischtennis und Schach, fahre Rad und verfolge die Finanzmärkte.
   portraitAlt: Porträt von Akshat Gupta
   location: Stuttgart, Deutschland
   workJump: Projekte ansehen
-  selectedLabel: Ausgewählte Arbeiten
-  selected:
-    - name: PDF Tools
-      path: work/#pdf-tools
-    - name: GlyphNet
-      path: publications/#glyphnet
-    - name: LLM-Evaluation (Englisch)
-      path: posts/evaluating-llms/
-      language: en

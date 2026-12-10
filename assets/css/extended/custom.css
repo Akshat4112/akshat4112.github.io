@@ -72,7 +72,8 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
 .personal-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 180px;
-  grid-template-areas: "role aside" "opening aside" "actions aside" "selected aside";
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas: "role aside" "opening aside" "actions aside";
   gap: 10px 48px;
   align-items: start;
   padding: 56px 0 36px;
@@ -105,7 +106,7 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
 
 .intro-bio p + p { margin-top: 1em; }
 
-.intro-opening a, .intro-bio a, .intro-selected a, .featured-writing a {
+.intro-opening a, .intro-bio a, .featured-writing a {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: .17em;
@@ -124,10 +125,7 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
 }
 .intro-actions .intro-work-link { background: var(--accent-soft); }
 .intro-actions a:hover { text-decoration: underline; text-underline-offset: .17em; }
-.intro-selected { grid-area: selected; margin-top: 16px; }
-.intro-selected h2, .featured-writing h2 { font-size: 1rem; font-weight: 650; }
-.intro-selected ul { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 4px; list-style: none; }
-.intro-selected a { display: inline-flex; align-items: center; min-height: 44px; }
+.featured-writing h2 { font-size: 1rem; font-weight: 650; }
 .featured-writing { margin: 0 0 30px; padding: 16px 18px; border-inline-start: 3px solid var(--accent); background: var(--accent-soft); }
 .featured-writing ul { padding-inline-start: 20px; margin-top: 6px; }
 .featured-writing li + li { margin-top: 6px; }
@@ -221,8 +219,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, va
   .portfolio-home { width: min(100% - 30px, 900px); }
   .personal-intro {
     grid-template-columns: 66px minmax(0, 1fr);
-    grid-template-rows: auto auto auto auto auto;
-    grid-template-areas: "portrait role" "portrait location" "opening opening" "actions actions" "selected selected";
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: "portrait role" "portrait location" "opening opening" "actions actions";
     gap: 6px 16px;
     padding: 32px 0;
   }

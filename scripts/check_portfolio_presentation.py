@@ -56,21 +56,13 @@ def main() -> None:
         assert hrefs(home.elements("intro-actions")[0]) == [f"{prefix}/work/", f"{prefix}/cv/"]
 
         bio = home.elements("intro-bio")[0]
-        assert len([node for node in bio.descendants() if node.tag == "p"]) == 7
+        assert len([node for node in bio.descendants() if node.tag == "p"]) == 6
         assert {f"{prefix}/posts/", "https://github.com/Akshat4112/speaker-diffusion",
                 "https://github.com/Akshat4112/Glyphnet",
                 "https://github.com/Akshat4112/unsupervised-speaker-diarization"} <= set(hrefs(bio))
 
-        selected = home.elements("intro-selected")[0]
-        assert hrefs(selected) == [
-            f"{prefix}/work/#pdf-tools", f"{prefix}/publications/#glyphnet", FEATURED_ARTICLES[1]
-        ]
-        for url in hrefs(selected):
-            target = urlparse(url)
-            destination = Document(root / target.path.strip("/") / "index.html")
-            if target.fragment:
-                assert any(node.attrs.get("id") == target.fragment
-                           for node in destination.root.descendants()), url
+        assert "https://github.com/Akshat4112/school-erp" not in hrefs(bio)
+        assert not home.elements("intro-selected")
 
         about = Document(local / "about/index.html")
         cv = Document(local / "cv/index.html")
