@@ -96,7 +96,16 @@ body { font-family: var(--sans); font-size: 16px; letter-spacing: -0.01em; }
   line-height: 1.72;
 }
 
-.intro-opening a, .intro-selected a, .featured-writing a {
+.intro-bio {
+  max-width: 42rem;
+  padding-block-end: 36px;
+  color: var(--content);
+  line-height: 1.72;
+}
+
+.intro-bio p + p { margin-top: 1em; }
+
+.intro-opening a, .intro-bio a, .intro-selected a, .featured-writing a {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: .17em;
@@ -233,6 +242,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid color-mix(in srgb, va
   .personal-intro { padding-block: 24px; }
   .intro-opening { font-size: 1rem; line-height: 1.55; }
   .intro-actions a { padding-inline: 10px; }
+}
+
+@media (max-width: 360px) {
+  .personal-intro { padding-block-start: 12px; }
+  .intro-opening { line-height: 1.4; }
+  .intro-actions { column-gap: 8px; }
+  .intro-actions a { padding-inline: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

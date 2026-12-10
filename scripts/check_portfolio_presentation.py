@@ -55,6 +55,12 @@ def main() -> None:
         assert "https://additiv.com/" in hrefs(home.elements("intro-opening")[0])
         assert hrefs(home.elements("intro-actions")[0]) == [f"{prefix}/work/", f"{prefix}/cv/"]
 
+        bio = home.elements("intro-bio")[0]
+        assert len([node for node in bio.descendants() if node.tag == "p"]) == 7
+        assert {f"{prefix}/posts/", "https://github.com/Akshat4112/speaker-diffusion",
+                "https://github.com/Akshat4112/Glyphnet",
+                "https://github.com/Akshat4112/unsupervised-speaker-diarization"} <= set(hrefs(bio))
+
         selected = home.elements("intro-selected")[0]
         assert hrefs(selected) == [
             f"{prefix}/work/#pdf-tools", f"{prefix}/publications/#glyphnet", FEATURED_ARTICLES[1]
