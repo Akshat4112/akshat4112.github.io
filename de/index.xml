@@ -11,15 +11,8 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 15 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://akshat4112.github.io/de/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Aktuell</title>
-      <link>https://akshat4112.github.io/de/now/</link>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://akshat4112.github.io/de/now/</guid>
-      <description>Woran Akshat Gupta derzeit arbeitet: verlässliche KI-Systeme, öffentliche Projekte, Forschung und Lernen.</description>
-    </item>
     <item>
       <title>Über mich</title>
       <link>https://akshat4112.github.io/de/about/</link>
@@ -28,19 +21,33 @@
       <description>Über Akshat Gupta – Ingenieur für angewandte KI mit Schwerpunkt auf agentenbasierten Systemen, Dokumentenintelligenz, Evaluation und vertrauenswürdigem maschinellem Lernen.</description>
     </item>
     <item>
+      <title>Aktuell</title>
+      <link>https://akshat4112.github.io/de/now/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://akshat4112.github.io/de/now/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Datenschutz und Analyse</title>
       <link>https://akshat4112.github.io/de/privacy/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://akshat4112.github.io/de/privacy/</guid>
       <description>&lt;p&gt;Dieses persönliche Portfolio verwendet Google Analytics 4 (Mess-ID &lt;code&gt;G-8YC2E5MW2M&lt;/code&gt;) nur, wenn Sie &lt;strong&gt;Zustimmen&lt;/strong&gt; wählen. Bis dahin wird der Google-Tag nicht geladen und diese Website sendet keine Analysedaten an Google. Bei Ablehnung funktioniert das Portfolio weiterhin normal.&lt;/p&gt;
-&lt;p&gt;Nach Ihrer Zustimmung erfasst Analytics Seitenaufrufe und ausgewählte Interaktionen: Projektlinks, Öffnen des Lebenslauf-Links, Klicks auf den E-Mail-Link, GitHub und LinkedIn, Sprachwechsel, Lesefortschritt bei Artikeln sowie weitere externe Links. Ereignisparameter enthalten die Sprache der Website, einen öffentlichen Projekttitel oder den Host einer externen Seite – nicht Ihre E-Mail-Adresse, Eingaben oder vollständige Links mit Abfrageparametern. Der Lebenslauf-Link öffnet zurzeit eine Ansicht in Google Drive; das Ereignis &lt;code&gt;download_cv&lt;/code&gt; zählt den Klick auf diesen Link und keinen bestätigten Download. Google kann im Rahmen des Dienstes technische Informationen wie IP-Adresse und Browserdaten verarbeiten. In der Tag-Konfiguration sind Google Signals und Anzeigenpersonalisierung deaktiviert.&lt;/p&gt;</description>
+&lt;p&gt;Nach Ihrer Zustimmung erfasst Analytics Seitenaufrufe und ausgewählte Interaktionen: Projektlinks, Öffnen des Lebenslauf-Links, Klicks auf den E-Mail-Link, GitHub und LinkedIn, Sprachwechsel, Lesefortschritt bei Artikeln sowie weitere externe Links. Ereignisparameter enthalten die Sprache der Website, einen öffentlichen Projekttitel oder den Host einer externen Seite – nicht Ihre E-Mail-Adresse, Eingaben oder vollständige Links mit Abfrageparametern. Das Ereignis &lt;code&gt;download_cv&lt;/code&gt; zählt Klicks, die die Lebenslaufseite auf dieser Website öffnen. Google kann im Rahmen des Dienstes technische Informationen wie IP-Adresse und Browserdaten verarbeiten. In der Tag-Konfiguration sind Google Signals und Anzeigenpersonalisierung deaktiviert.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lebenslauf · Akshat Gupta</title>
+      <link>https://akshat4112.github.io/de/cv/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://akshat4112.github.io/de/cv/</guid>
+      <description>Berufserfahrung, Ausbildung und Kenntnisse</description>
     </item>
     <item>
       <title>Projekte</title>
       <link>https://akshat4112.github.io/de/work/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://akshat4112.github.io/de/work/</guid>
-      <description>Berufliche KI-Projekte, öffentliche Anwendungen, Forschungsprototypen und offene Datensätze von Akshat Gupta.</description>
+      <description>Open-Source-Anwendungen und öffentliche Datensätze von Akshat Gupta.</description>
     </item>
   </channel>
 </rss>
