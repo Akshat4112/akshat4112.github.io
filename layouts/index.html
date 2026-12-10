@@ -14,14 +14,6 @@
       <a class="intro-work-link" href="{{ "work/" | relLangURL }}">{{ $copy.workJump }}</a>
       {{ partial "cv_link.html" . }}
     </div>
-    <section class="intro-selected" aria-labelledby="selected-work-title">
-      <h2 id="selected-work-title">{{ $copy.selectedLabel }}</h2>
-      <ul>
-        {{- range $copy.selected }}
-        <li><a href="{{ if eq .language "en" }}{{ .path | relURL }}{{ else }}{{ .path | relLangURL }}{{ end }}"{{ with .language }} hreflang="{{ . }}"{{ end }}>{{ .name }}</a></li>
-        {{- end }}
-      </ul>
-    </section>
   </header>
   <div class="intro-bio">{{ $copy.bio | markdownify }}</div>
 </div>
