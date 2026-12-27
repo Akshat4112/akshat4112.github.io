@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-labelledby="title desc">
+<title id="title">Knowledge-graph-guided diffusion, conceptual diagram</title><desc id="desc">A knowledge graph is encoded as embeddings, which condition latent diffusion for attribute-controlled image generation. This is a conceptual illustration, not a result figure.</desc>
+<rect width="840" height="300" rx="14" fill="#f3f5f9"/><rect x="14" y="14" width="812" height="272" rx="10" fill="#fff" stroke="#d8dce2"/>
+<g font-family="system-ui,sans-serif" fill="#17243a"><text x="35" y="43" font-size="12" font-weight="700" letter-spacing="2">KGGLDM / CONCEPTUAL PIPELINE</text>
+<g stroke="#6b58c0" stroke-width="2" fill="none"><path d="M80 114L115 89L156 119L112 164L80 114M115 89L112 164M156 119L180 158"/></g><g fill="#6b58c0"><circle cx="80" cy="114" r="7"/><circle cx="115" cy="89" r="7"/><circle cx="156" cy="119" r="7"/><circle cx="112" cy="164" r="7"/><circle cx="180" cy="158" r="7"/></g>
+<g fill="#e9e3f7" stroke="#6b58c0"><rect x="235" y="84" width="17" height="86" rx="4"/><rect x="257" y="96" width="17" height="74" rx="4"/><rect x="279" y="72" width="17" height="98" rx="4"/><rect x="301" y="111" width="17" height="59" rx="4"/></g>
+<g fill="#e2ecf6" stroke="#315a9d"><rect x="382" y="84" width="114" height="85" rx="9"/><rect x="391" y="93" width="96" height="67" rx="5" stroke-dasharray="3 4"/></g><g fill="#315a9d"><circle cx="415" cy="115" r="4"/><circle cx="450" cy="137" r="4"/><circle cx="464" cy="110" r="4"/><circle cx="424" cy="140" r="4"/></g>
+<rect x="583" y="84" width="145" height="85" rx="9" fill="#e2eee7" stroke="#3b8177"/><path d="M606 146L630 119L652 138L674 105L704 146Z" fill="#3b8177" opacity=".8"/><circle cx="609" cy="103" r="8" fill="#6b58c0"/>
+<g stroke="#53668a" stroke-width="2" fill="none"><path d="M193 128H222m-7-6 7 6-7 6M329 128H368m-7-6 7 6-7 6M510 128H569m-7-6 7 6-7 6"/></g>
+<g font-size="15" font-weight="650" text-anchor="middle"><text x="129" y="208">Knowledge graph</text><text x="277" y="208">Embeddings</text><text x="439" y="208">Latent diffusion</text><text x="655" y="208">Generated image</text></g>
+<text x="35" y="259" font-size="13" fill="#687485">Illustration of the public thesis approach · not an experimental result</text></g></svg>
