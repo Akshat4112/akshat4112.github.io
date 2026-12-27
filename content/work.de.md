@@ -18,21 +18,25 @@ Bei additiv verantworte ich die technische Konzeption und Entwicklung wiederverw
 
 ## PDF Tools (MyPDFPlace)
 
-Ich habe MyPDFPlace entwickelt, eine Browser-Anwendung zum Organisieren, Lesen und Konvertieren von PDFs. Sie verarbeitet ausgewählte Dateien auf dem Gerät. In der Fallstudie beschreibe ich, wie ich die exportierten Dateien im Browser-Workflow unabhängig prüfe.
+Ich habe MyPDFPlace entwickelt, eine Browser-Anwendung zum Organisieren, Lesen und Konvertieren von PDFs. Sie verarbeitet ausgewählte Dateien lokal auf dem Gerät. Das ursprüngliche Repository dokumentiert die lokale Architektur und explizite Exportprüfungen. In der Fallstudie beschreibe ich, wie ich exportierte Dateien unabhängig prüfe.
 
 [PDF Tools öffnen](https://mypdfplace.de/de/) · [Quellcode](https://github.com/Akshat4112/pdf-tools) · [Fallstudie zur Exportprüfung (Englisch)](/posts/pdf-tools-output-validation/)
 
 ![Startseite von PDF Tools mit Links zu PDF-Werkzeugen und einem Hinweis zur lokalen Verarbeitung](/projects/pdf-tools-home.jpg)
 
+![Übersicht der lokalen PDF-Verarbeitung aus dem PDF-Tools-Repository](/projects/pdf-tools-local-processing.svg)
+
+*Originale Architekturabbildung ([Quelle, Englisch](https://github.com/Akshat4112/pdf-tools/blob/main/docs/architecture/local-processing-overview.svg)).*
+
 ## ImmoPilot DE
 
-Ich habe einen Rechner entwickelt, mit dem sich Immobilienkauf und Finanzierung in Deutschland vergleichen lassen. Szenarien lassen sich speichern, und verschiedene Tilgungsverläufe können direkt verglichen werden. Die App ist eine öffentlich zugängliche Entwicklungsvorschau.
+Ich habe einen lokal arbeitenden Haushaltsfinanzplaner entwickelt, um Immobilienkauf, Hypothekentilgung, Mieteinnahmen, Cashflow und Eigenkapital zu untersuchen. Szenarien lassen sich speichern und vergleichen. Die App ist eine öffentliche Entwicklungsvorschau und keine Finanzberatung.
 
 [ImmoPilot DE öffnen](https://akshat4112.github.io/immopilot-de/) · [Quellcode](https://github.com/Akshat4112/immopilot-de)
 
 ## NettoPilot DE
 
-Ich entwickle einen Gehaltsrechner und einen Vergleich für Stellenangebote in Deutschland. Der aktuelle Stand ist als Online-Vorschau verfügbar.
+Ich entwickle ein Werkzeug zum Vergleich von Gehältern und Stellenangeboten in Deutschland. Die öffentliche Vorschau zeigt die technische Grundlage mit React und TypeScript; fertige Gehaltsberechnungen werden noch nicht beansprucht.
 
 [NettoPilot DE öffnen](https://akshat4112.github.io/nettopilot-de/) · [Quellcode](https://github.com/Akshat4112/nettopilot-de)
 
@@ -42,7 +46,6 @@ Ich habe einen Präferenzdatensatz für verständliche Finanztexte veröffentlic
 
 ## Weitere Open-Source-Projekte
 
-- [Sprecherdiarisierung](https://github.com/Akshat4112/unsupervised-speaker-diarization) — Open-Source-Projekt zur Frage, wer wann gesprochen hat.
 - [Machine Learning Case Studies](https://github.com/Akshat4112/machine-learning-case-studies) — Notebooks zu NLP, Computer Vision und klassischem maschinellem Lernen.
 - [Awesome NLP Resources](https://github.com/Akshat4112/Awesome-NLP-Resources) — Eine kuratierte NLP-Leseliste.
 - [Research Paper Presentations](https://github.com/Akshat4112/research-paper-presentations) — Folien zu Forschungspapern.

@@ -97,14 +97,24 @@ def main() -> None:
         assert public_app in hrefs(work)
         assert "https://akshat4112.github.io/pdf-tools/" not in hrefs(work)
         assert "/posts/evaluating-llms/" in hrefs(work)
-        assert "https://github.com/Akshat4112/unsupervised-speaker-diarization" in hrefs(work)
+        assert "https://github.com/Akshat4112/unsupervised-speaker-diarization" not in hrefs(work)
         assert any(node.tag == "img" and node.attrs.get("src") == "/projects/pdf-tools-home.jpg"
                    for node in work.descendants())
 
         research = Document(local / "publications/index.html").elements("post-content")[0]
-        assert [node.attrs.get("id") for node in research.descendants() if node.tag == "h2"] == [
+        assert [node.attrs.get("id") for node in research.descendants() if node.tag == "h2"][:3] == [
             "glyphnet", "kggldm", "speakerdiff",
         ]
+        assert len([node for node in research.descendants() if node.tag == "h2"]) == 5
+        for image in ("/publications/architecture.png", "/projects/research/kggldm-concept.svg",
+                      "/projects/research/speakerdiff-concept.svg"):
+            assert any(node.tag == "img" and node.attrs.get("src") == image and node.attrs.get("alt")
+                       for node in research.descendants()), (language, image)
+            assert (root / image.lstrip("/")).exists(), image
+        assert {"https://github.com/Akshat4112/syntactic-error-in-neural-networks",
+                "https://github.com/Akshat4112/Interpreting-bidirectional-crf-lstm-for-disease-entity-recognition"} <= set(hrefs(research))
+        assert any(node.tag == "img" and node.attrs.get("src") == "/projects/pdf-tools-local-processing.svg"
+                   for node in work.descendants())
         assert {"/publications/glyphnet/", "https://arxiv.org/abs/2306.10392",
                 "https://huggingface.co/datasets/Akshat4112/Glyphnet",
                 "https://www.ki.uni-stuttgart.de/departments/ac/teaching/student-theses/KGGLDM--Knowledge-Graph-Guided-Diffusion-Models-for-advanced-learning/",

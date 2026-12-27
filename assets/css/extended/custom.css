@@ -368,3 +368,8 @@ body.dark #research-graph .cluster-node.is-active{stroke:#111827}
   .header .logo > a .brand-mark { width: 26px; height: 26px; }
   .header #menu a { font-size: 13px; padding-inline: 3px; }
 }
+
+/* Preserve the intrinsic aspect ratio of repository figures when scaled down. */
+.post-content img[width][height] { height: auto; }
+/* The original research figure uses transparent pixels and dark text. */
+.post-content img[src$="/publications/architecture.png"] { background: #fff; border-radius: 6px; }
