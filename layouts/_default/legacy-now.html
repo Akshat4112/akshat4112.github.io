@@ -1,4 +1,10 @@
-{{- $destination := printf "%s#currently" (site.GetPage "/about").RelPermalink -}}
+{{- $destination := site.Home.RelPermalink -}}
+{{- $label := i18n "return_home" -}}
+{{- if eq .Params.legacy_target "work" -}}
+  {{- $anchor := cond (eq .Lang "de") "enterprise-ki-plattformen" "enterprise-ai-platform-engineering" -}}
+  {{- $destination = printf "%s#%s" (site.GetPage "/work").RelPermalink $anchor -}}
+  {{- $label = i18n "currently_on_about" -}}
+{{- end -}}
 <!doctype html>
 <html lang="{{ .Lang }}">
 <head>
@@ -10,6 +16,6 @@
   <meta http-equiv="refresh" content="0; url={{ $destination }}">
 </head>
 <body>
-  <p><a href="{{ $destination }}">{{ i18n "currently_on_about" }}</a></p>
+  <p><a href="{{ $destination }}">{{ $label }}</a></p>
 </body>
 </html>

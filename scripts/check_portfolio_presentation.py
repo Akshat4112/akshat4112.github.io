@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 from check_navigation_accessibility import Document
 
 
-MAIN_ROUTES = ("", "work/", "publications/", "posts/", "about/")
+MAIN_ROUTES = ("", "work/", "publications/", "posts/")
 FEATURED_ARTICLES = (
     "/posts/llm-agents/",
     "/posts/evaluating-llms/",
@@ -49,35 +49,45 @@ def main() -> None:
             )
 
         home = Document(local / "index.html")
-        portrait = home.elements("intro-portrait")[0]
-        assert portrait.attrs.get("src") == "/akshat_gupta.jpg"
-        assert all(portrait.attrs.get(name) for name in ("alt", "width", "height"))
+        assert not home.elements("intro-portrait")
+        assert home.elements("intro-location")[0].text().startswith(
+            "Stuttgart, Deutschland" if prefix else "Stuttgart, Germany"
+        )
         assert "https://additiv.com/" in hrefs(home.elements("intro-opening")[0])
-        assert hrefs(home.elements("intro-actions")[0]) == [f"{prefix}/work/", f"{prefix}/cv/"]
+        assert hrefs(home.elements("intro-actions")[0]) == [
+            f"{prefix}/work/", f"{prefix}/cv/", "https://github.com/Akshat4112",
+            "https://www.linkedin.com/in/akshat-rg/",
+        ]
+        assert home.elements("intro-role")[0].text() == "AI Engineer"
+        assert not home.elements("intro-bio") and not home.elements("intro-selected")
+        assert len(home.elements("topic-button")) == 3
+        assert all(node.attrs.get("aria-pressed") == "false" for node in home.elements("topic-button"))
+        assert [node.attrs.get("data-select") for node in home.elements("topic-button")] == ["evidence", "agents", "evaluation"]
+        assert [hrefs(card)[0] for card in home.elements("index-item")] == [
+            "/posts/rag-and-llms/", "/posts/llm-agents/", "/posts/pdf-tools-output-validation/",
+        ]
+        assert all(links(card)[0].attrs.get("hreflang") == "en" for card in home.elements("index-item"))
+        assert ("EN" in home.elements("index-item")[0].text()) == bool(prefix)
+        assert len([node for node in home.root.descendants() if node.attrs.get("id") == "theme-toggle"]) == 1
+        assert len([node for node in home.root.descendants() if node.tag == "script" and node.attrs.get("src") == "/js/research-map.js"]) == 1
 
-        bio = home.elements("intro-bio")[0]
-        assert len([node for node in bio.descendants() if node.tag == "p"]) == 6
-        assert {f"{prefix}/posts/", "https://github.com/Akshat4112/speaker-diffusion",
-                "https://github.com/Akshat4112/Glyphnet",
-                "https://github.com/Akshat4112/unsupervised-speaker-diarization"} <= set(hrefs(bio))
-
-        assert "https://github.com/Akshat4112/school-erp" not in hrefs(bio)
-        assert not home.elements("intro-selected")
-
-        about = Document(local / "about/index.html")
         cv = Document(local / "cv/index.html")
-        for page in (home, about):
-            cv_link = page.elements("cv-link")[0]
-            assert cv_link.attrs.get("href") == f"{prefix}/cv/"
-            assert "data-cv-link" in cv_link.attrs
-        for page in (about, cv):
-            assert any(node.attrs.get("id") == experience for node in page.root.descendants())
+        cv_link = home.elements("cv-link")[0]
+        assert cv_link.attrs.get("href") == f"{prefix}/cv/"
+        assert "data-cv-link" in cv_link.attrs
+        assert any(node.attrs.get("id") == experience for node in cv.root.descendants())
         assert "additiv" in cv.elements("post-content")[0].text()
 
         work = Document(local / "work/index.html").elements("post-content")[0]
-        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"][:3] == [
-            "pdf-tools", "immopilot-de", "nettopilot-de",
+        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"][:4] == [
+            "enterprise-ki-plattformen" if prefix else "enterprise-ai-platform-engineering",
+            "pdf-tools-mypdfplace", "immopilot-de", "nettopilot-de",
         ]
+        public_app = "https://mypdfplace.de/de/" if prefix else "https://mypdfplace.de/"
+        assert public_app in hrefs(work)
+        assert "https://akshat4112.github.io/pdf-tools/" not in hrefs(work)
+        assert "/posts/evaluating-llms/" in hrefs(work)
+        assert "https://github.com/Akshat4112/unsupervised-speaker-diarization" in hrefs(work)
         assert any(node.tag == "img" and node.attrs.get("src") == "/projects/pdf-tools-home.jpg"
                    for node in work.descendants())
 

@@ -12,7 +12,7 @@ languages:
     weight: 1
     params:
       languageAltTitle: English
-      description: "Akshat Gupta is an applied AI engineer and researcher working across agentic AI, document intelligence, evaluation, NLP, speech, and trustworthy machine learning."
+      description: "Akshat Gupta, AI Engineer, builds enterprise AI platforms and agentic systems for regulated financial workflows, focusing on document intelligence, evidence grounding and evaluation."
     menu:
       main:
         - name: Work
@@ -24,16 +24,13 @@ languages:
         - name: Writing
           url: /posts/
           weight: 15
-        - name: About
-          url: /about/
-          weight: 20
   de:
     languageCode: de-DE
     languageName: Deutsch
     weight: 2
     params:
       languageAltTitle: Deutsch
-      description: "Akshat Gupta ist Ingenieur für angewandte KI und Forscher mit Schwerpunkt auf agentenbasierten KI-Systemen, Dokumentenintelligenz, Evaluation, NLP, Sprachverarbeitung und vertrauenswürdigem maschinellem Lernen."
+      description: "Akshat Gupta, AI Engineer, entwickelt Enterprise-KI-Plattformen und Agentensysteme für regulierte Finanzprozesse mit Schwerpunkt auf Dokumentenintelligenz, Quellenbelegen und Evaluation."
     menu:
       main:
         - name: Projekte
@@ -45,9 +42,6 @@ languages:
         - name: Artikel
           url: /posts/
           weight: 15
-        - name: Über mich
-          url: /about/
-          weight: 20
 
 enableInlineShortcodes: true
 enableRobotsTXT: true
@@ -88,13 +82,13 @@ params:
       - "https://kaggle.com/akshat4112/"
   mainSections:
     - posts
-  description: "Akshat Gupta is an applied AI engineer and researcher working across agentic AI, document intelligence, evaluation, NLP, speech, and trustworthy machine learning."
+  description: "Akshat Gupta, AI Engineer, builds enterprise AI platforms and agentic systems for regulated financial workflows, focusing on document intelligence, evidence grounding and evaluation."
   images: ["/akshat_gupta.jpg"]
 
   profileMode:
     enabled: true
     title: "Akshat Gupta" # optional default will be site title
-    subtitle: "Applied AI Engineer | Agentic AI & LLM Systems | Production AI"
+    subtitle: "AI Engineer"
     imageUrl: "/akshat_gupta.jpg" # optional
     imageTitle: "Akshat Gupta" # optional
     imageWidth: 120 # custom size
