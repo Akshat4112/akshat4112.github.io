@@ -30,7 +30,7 @@ en:
     - {label: LLM agents, href: /posts/llm-agents/}
     - {label: Reliable RAG, href: /posts/rag-and-llms/}
     - {label: Evaluating LLMs, href: /posts/evaluating-llms/}
-  featuredEyebrow: OPEN SOURCE
+  featuredEyebrow: PUBLIC WORK
   otherEyebrow: INDEPENDENT
   moreEyebrow: RESOURCES
   featuredTitle: Selected public projects
@@ -62,7 +62,7 @@ en:
       contribution: Published a preference dataset for financial plain-language explanations, with training splits for supervised fine-tuning and direct preference optimization.
       technology: SFT and DPO data preparation, preference pairs, structured dataset release.
       datasetLabel: Public training dataset
-      datasetNote: Supervised fine-tuning and preference optimization splits
+      datasetNote: English · CC BY-NC-SA 3.0 (noncommercial)
       links:
         - {label: Dataset card, href: "https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset"}
     - id: immopilot-de
@@ -121,7 +121,7 @@ de:
     - {label: LLM-Agenten (EN), href: /posts/llm-agents/}
     - {label: Zuverlässiges RAG (EN), href: /posts/rag-and-llms/}
     - {label: LLM-Evaluation (EN), href: /posts/evaluating-llms/}
-  featuredEyebrow: OPEN SOURCE
+  featuredEyebrow: ÖFFENTLICHE PROJEKTE
   otherEyebrow: UNABHÄNGIG
   moreEyebrow: RESSOURCEN
   featuredTitle: Ausgewählte öffentliche Projekte
@@ -153,7 +153,7 @@ de:
       contribution: Veröffentlichung eines Präferenzdatensatzes für verständliche Finanztexte mit Trainingssplits für Supervised Fine-Tuning und Direct Preference Optimization.
       technology: SFT- und DPO-Datenaufbereitung, Präferenzpaare, strukturierter Datensatz.
       datasetLabel: Öffentlicher Trainingsdatensatz
-      datasetNote: Datensplits für Supervised Fine-Tuning und Präferenzoptimierung
+      datasetNote: Englisch · CC BY-NC-SA 3.0 (nicht kommerziell)
       links:
         - {label: Datensatzbeschreibung (EN), href: "https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset"}
     - id: immopilot-de

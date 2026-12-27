@@ -64,7 +64,7 @@
         {{- end }}
       </div>
     </section>
-    <section class="work-section" aria-labelledby="more-open-source-work">
+    <section class="work-section" aria-labelledby="more-open-source-work"{{ if eq .Lang "de" }} id="weitere-open-source-projekte"{{ end }}>
       <div class="work-section-heading">
         <p class="work-eyebrow">04 / {{ $copy.moreEyebrow }}</p>
         <h2 id="more-open-source-work">{{ $copy.moreTitle }}</h2>
