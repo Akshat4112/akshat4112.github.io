@@ -1,1 +1,2 @@
-<a class="cv-link" data-cv-link href="{{ (site.GetPage "/cv").RelPermalink }}">{{ i18n "view_cv" }}</a>
+{{- $cvURL := site.Params.cvPdfUrl | default (site.GetPage "/cv").RelPermalink -}}
+<a class="cv-link" data-cv-link href="{{ $cvURL }}"{{ if site.Params.cvPdfUrl }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ i18n "view_cv" }}</a>

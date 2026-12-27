@@ -75,6 +75,7 @@ markup:
 
 params:
   author: "Akshat Gupta"
+  cvPdfUrl: "" # Set to the owner-approved public PDF URL when available.
   defaultTheme: auto
   env: production
   social:

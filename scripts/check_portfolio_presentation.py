@@ -83,8 +83,10 @@ def main() -> None:
         cv_link = home.elements("cv-link")[0]
         assert cv_link.attrs.get("href") == f"{prefix}/cv/"
         assert "data-cv-link" in cv_link.attrs
-        assert any(node.attrs.get("id") == experience for node in cv.root.descendants())
-        assert "additiv" in cv.elements("post-content")[0].text()
+        assert not any(node.attrs.get("id") == experience for node in cv.root.descendants())
+        assert "additiv" not in cv.elements("post-content")[0].text()
+        assert "PDF" in cv.elements("post-content")[0].text()
+        assert any(node.tag == "meta" and node.attrs.get("name") == "robots" and "noindex" in node.attrs.get("content", "") for node in cv.root.descendants())
 
         work = Document(local / "work/index.html").elements("post-content")[0]
         assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"][:4] == [
