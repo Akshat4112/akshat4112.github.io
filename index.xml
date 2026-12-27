@@ -170,9 +170,9 @@
     <item>
       <title>About</title>
       <link>https://akshat4112.github.io/about/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://akshat4112.github.io/about/</guid>
-      <description>About Akshat Gupta — an applied AI engineer working on agentic systems, document intelligence, evaluation, and trustworthy machine learning.</description>
+      <description></description>
     </item>
     <item>
       <title>CV · Akshat Gupta</title>
@@ -201,7 +201,7 @@
       <link>https://akshat4112.github.io/work/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://akshat4112.github.io/work/</guid>
-      <description>Open-source applications and datasets by Akshat Gupta.</description>
+      <description>Enterprise AI platform engineering, applied AI research and selected open-source projects by Akshat Gupta.</description>
     </item>
   </channel>
 </rss>
