@@ -24,6 +24,9 @@ languages:
         - name: Writing
           url: /posts/
           weight: 15
+        - name: CV
+          url: /cv/
+          weight: 20
   de:
     languageCode: de-DE
     languageName: Deutsch
@@ -42,6 +45,9 @@ languages:
         - name: Artikel
           url: /posts/
           weight: 15
+        - name: Lebenslauf
+          url: /cv/
+          weight: 20
 
 enableInlineShortcodes: true
 enableRobotsTXT: true
