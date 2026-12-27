@@ -1,12 +1,12 @@
 {{- $project := .project -}}
 {{- $labels := .labels -}}
-<article class="work-card{{ if .featured }} work-card-featured{{ end }}" aria-labelledby="{{ $project.id }}">
+<article class="work-card{{ if .featured }} work-card-featured{{ end }}{{ if .wide }} work-card-wide{{ end }}" aria-labelledby="{{ $project.id }}">
   <div class="work-card-title">
     <p class="work-status">{{ $project.status }}</p>
     <h3 id="{{ $project.id }}">{{ $project.name }}</h3>
   </div>
   {{- if $project.image }}
-  <figure class="work-card-visual">
+  <figure class="work-card-visual{{ if eq $project.id "glyphnet" }} work-paper-visual{{ end }}">
     <img src="{{ $project.image }}" alt="{{ $project.alt }}" loading="lazy">
   </figure>
   {{- else if $project.datasetLabel }}

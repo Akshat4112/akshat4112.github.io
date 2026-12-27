@@ -6,11 +6,14 @@
     <h1>{{ .Title }}<span aria-hidden="true">.</span></h1>
     <p class="work-lead">{{ $copy.hero }}</p>
     <p class="work-intro-copy">{{ $copy.intro }}</p>
+    <ul class="work-focus" aria-label="{{ $copy.fieldLabels.technology }}">
+    {{ range $copy.focus }}<li>{{ . }}</li>{{ end }}
+    </ul>
   </header>
   <nav class="work-jump" aria-label="{{ $copy.indexLabel }}">
     <a href="#{{ $copy.enterpriseId }}">{{ $copy.enterpriseTitle }}</a>
+    <a href="#selected-public-projects">{{ $copy.featuredTitle }}</a>
     <a href="#pdf-tools-mypdfplace">MyPDFPlace</a>
-    <a href="#finplainlm">FinPlainLM</a>
     <a href="#independent-experiments">{{ $copy.otherTitle }}</a>
   </nav>
 
@@ -51,6 +54,10 @@
         {{ partial "work_project.html" (dict "project" . "labels" $copy.fieldLabels "featured" true) }}
         {{- end }}
       </div>
+      <div class="work-evidence work-research-links">
+        <p>{{ $copy.researchLabel }}</p>
+        <ul>{{ range $copy.researchLinks }}<li><a href="{{ .href }}">{{ .label }} ↗</a></li>{{ end }}</ul>
+      </div>
     </section>
     <section class="work-section" aria-labelledby="independent-experiments">
       <div class="work-section-heading">
@@ -59,7 +66,8 @@
         <p>{{ $copy.otherIntro }}</p>
       </div>
       <div class="work-project-grid">
-        {{- range after 2 $copy.projects }}
+        {{ partial "work_project.html" (dict "project" (index $copy.projects 2) "labels" $copy.fieldLabels "wide" true) }}
+        {{- range after 3 $copy.projects }}
         {{ partial "work_project.html" (dict "project" . "labels" $copy.fieldLabels "featured" false) }}
         {{- end }}
       </div>

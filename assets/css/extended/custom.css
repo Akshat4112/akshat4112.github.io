@@ -541,3 +541,38 @@ body.dark #research-graph .cluster-node.is-active{stroke:#111827}
 .work-card-featured .work-card-visual { aspect-ratio: 16 / 9; }
 .work-card-featured .work-card-visual img { height: 100%; object-fit: contain; }
 .work-dataset-visual { padding: clamp(16px,3vw,26px); }
+
+/* AI/ML focus areas, public research artifacts and secondary product proof. */
+.work-showcase .work-focus {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  gap: 7px;
+  margin-top: 16px;
+}
+.work-focus li {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 5px 9px;
+  font: 500 11px/1.5 var(--mono);
+  color: var(--content);
+}
+.work-paper-visual { background: #fff!important; }
+.work-card-featured .work-paper-visual img { padding: 10px; }
+.work-research-links { padding-top: 18px; }
+.work-card-wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr);
+  column-gap: 22px;
+  align-items: start;
+}
+.work-card-wide .work-card-title { grid-column: 1 / -1; }
+.work-card-wide .work-card-visual { grid-column: 1; align-self: start; }
+.work-card-wide .work-card-details { grid-column: 2; }
+.work-card-wide .work-card-links, .work-card-wide .work-architecture { grid-column: 1 / -1; }
+@media (max-width: 850px) {
+  .work-card-wide { display: flex; flex-direction: column; }
+  .work-card-wide .work-card-visual { width: 100%; }
+}
