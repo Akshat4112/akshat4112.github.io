@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 from check_navigation_accessibility import Document
 
 
-MAIN_ROUTES = ("", "work/", "publications/", "posts/")
+MAIN_ROUTES = ("", "work/", "publications/", "posts/", "cv/")
 FEATURED_ARTICLES = (
     "/posts/llm-agents/",
     "/posts/evaluating-llms/",
@@ -27,12 +27,20 @@ def main() -> None:
     root = Path(__file__).resolve().parents[1] / "public"
     for prefix, language, experience in (("", "en", "experience"), ("/de", "de", "berufserfahrung")):
         local = root / prefix.strip("/")
-        for route in (*MAIN_ROUTES, "cv/"):
+        for route in MAIN_ROUTES:
             page = Document(local / route / "index.html")
             menu = next(node for node in page.root.descendants() if node.attrs.get("id") == "menu")
             assert [urlparse(url).path for url in hrefs(menu)] == [
                 f"{prefix}/{entry}" for entry in MAIN_ROUTES[1:]
             ], (language, route)
+            assert page.elements("primary-navigation")[0].tag == "nav"
+            assert len(page.elements("header-controls")) == 1
+            assert len([node for node in page.elements("header-controls")[0].descendants() if node.attrs.get("id") == "theme-toggle"]) == 1
+            current = [link for link in links(menu) if link.attrs.get("aria-current") == "page"]
+            assert len(current) == (1 if route else 0)
+            if route:
+                assert urlparse(current[0].attrs["href"]).path == f"{prefix}/{route}"
+            assert "data-cv-link" in links(menu)[-1].attrs
             assert urlparse(hrefs(page.elements("logo")[0])[0]).path == f"{prefix}/"
             assert hrefs(page.elements("language-selector")[0]) == [f"/{route}", f"/de/{route}"]
 
