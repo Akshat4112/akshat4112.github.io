@@ -43,6 +43,12 @@ def main() -> None:
             assert "data-cv-link" in links(menu)[-1].attrs
             assert urlparse(hrefs(page.elements("logo")[0])[0]).path == f"{prefix}/"
             assert hrefs(page.elements("language-selector")[0]) == [f"/{route}", f"/de/{route}"]
+            icons = [urlparse(node.attrs["href"]).path for node in page.root.descendants()
+                     if node.tag == "link" and node.attrs.get("rel") in ("icon", "apple-touch-icon", "mask-icon")]
+            assert icons == ["/brand/orbit-v1.ico", "/brand/orbit-v1-16.png",
+                             "/brand/orbit-v1-32.png", "/brand/orbit-v1-touch.png", "/brand/orbit-v1-mask.svg"], icons
+            assert all((root / icon.lstrip("/")).exists() for icon in icons)
+
 
             footer = page.elements("footer")[0]
             actions = page.elements("footer-actions")[0]
