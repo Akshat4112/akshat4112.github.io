@@ -1,0 +1,321 @@
+en:
+  eyebrow: SELECTED AI / ML ENGINEERING
+  hero: Applied AI & machine learning, from models to production.
+  intro: I design AI systems that connect models, tools, structured data and evaluation to real workflows. My work spans LLM
+    agents, document intelligence, ML research and reliable deployment.
+  indexLabel: Jump to a section
+  enterpriseId: enterprise-ai-platform-engineering
+  enterpriseTitle: Enterprise AI platform engineering
+  enterpriseIntro: At additiv, I lead technical design and development of reusable, API-first AI platforms for regulated financial
+    workflows. The following highlights focus on architecture and engineering responsibilities.
+  enterprise:
+  - number: '01'
+    title: LLM & multi-agent platforms
+    scope: AI platform ownership
+    description: Designed and developed reusable LLM agent architectures, including multi-agent orchestration, tool interfaces,
+      configurable workflows, API integration and evaluation support.
+    outcome: Teams can assemble and deploy AI workflows on shared infrastructure rather than rebuilding the agent stack.
+    tags:
+    - LLM agents
+    - Tool calling
+    - API orchestration
+  - number: '02'
+    title: Document AI & extraction
+    scope: Lending and credit automation
+    description: Built document-heavy workflows combining document parsing, structured extraction, source-linked evidence,
+      cross-document checks and deterministic validation.
+    outcome: Models produce reviewable, grounded information for specialist credit and lending assessment.
+    tags:
+    - Document intelligence
+    - Structured outputs
+    - Evidence grounding
+  - number: '03'
+    title: Multi-agent reasoning & evaluation
+    scope: Insurance workflows
+    description: Own the technical design of multi-agent document-analysis workflows. Coordinate model outputs, comparison,
+      consolidation and specialist review; use reference-dataset evaluation and deterministic checks where appropriate.
+    outcome: Outputs are traceable, uncertain findings are flagged and decisions remain with human specialists.
+    tags:
+    - Multi-agent systems
+    - Reference evaluation
+    - Human-in-the-loop
+  evidenceLabel: Public writing on these engineering principles
+  evidence:
+  - label: LLM agents
+    href: /posts/llm-agents/
+  - label: Reliable RAG
+    href: /posts/rag-and-llms/
+  - label: Evaluating LLMs
+    href: /posts/evaluating-llms/
+  featuredEyebrow: PUBLIC AI / ML
+  otherEyebrow: APPLIED ENGINEERING
+  moreEyebrow: RESOURCES
+  featuredTitle: Selected AI/ML projects
+  featuredIntro: Research and publicly available ML artifacts, with direct links to the methods, datasets and publications.
+  otherTitle: Applied software & independent projects
+  otherIntro: Public software projects that demonstrate engineering fundamentals, local processing and product development.
+  fieldLabels:
+    problem: Problem
+    contribution: My contribution
+    technology: Technology
+  projects:
+  - id: finplainlm
+    name: FinPlainLM
+    status: Published dataset
+    problem: Financial text simplification requires readable rewrites that preserve meaning and numerical facts.
+    contribution: Published English SFT and preference-learning data for financial rewriting. The dataset card documents candidate
+      scoring and synthetic rejected rewrites; factual fidelity still needs independent validation.
+    technology: Supervised fine-tuning, DPO preference pairs, readability and factual-preservation heuristics.
+    datasetLabel: Public training dataset
+    datasetNote: English · CC BY-NC-SA 3.0 (noncommercial)
+    links:
+    - label: Dataset card
+      href: https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset
+  - id: glyphnet
+    name: GlyphNet
+    status: Published · AAAI AICS 2023
+    problem: Visually similar web-domain strings are difficult to distinguish using textual features alone.
+    contribution: Co-authored a study that renders domain strings as images, trains an attention-based CNN and publishes a
+      related image dataset.
+    technology: Computer vision, convolutional networks, channel and spatial attention, image classification.
+    image: /publications/architecture.png
+    alt: Original GlyphNet attention-based CNN architecture figure
+    links:
+    - label: Publication
+      href: /publications/glyphnet/
+    - label: Paper
+      href: https://arxiv.org/abs/2306.10392
+    - label: Code
+      href: https://github.com/Akshat4112/Glyphnet
+    - label: Dataset
+      href: https://huggingface.co/datasets/Akshat4112/Glyphnet
+  - id: pdf-tools-mypdfplace
+    name: MyPDFPlace
+    status: Live · Open source
+    problem: Everyday PDF workflows should not require uploading sensitive documents.
+    contribution: Built a local-processing browser application and documented independent validation of downloaded outputs.
+    technology: Browser memory, PDF libraries, web workers and export checks.
+    image: /projects/pdf-tools-home.jpg
+    alt: MyPDFPlace homepage showing its PDF workflows and local processing statement
+    architecture: /projects/pdf-tools-local-processing.svg
+    architectureAlt: Original local PDF processing architecture showing selection, local processing and download
+    architectureLabel: View architecture diagram
+    architectureSource: Original repository figure
+    links:
+    - label: Live application
+      href: https://mypdfplace.de/
+    - label: Source code
+      href: https://github.com/Akshat4112/pdf-tools
+    - label: Export validation case study
+      href: /posts/pdf-tools-output-validation/
+  - id: immopilot-de
+    name: ImmoPilot DE
+    status: Public development preview
+    problem: Property and financing scenarios are difficult to compare consistently.
+    contribution: Built a local-first household finance planner for exploring mortgages, rental income, cash flow and equity
+      through saved scenarios.
+    technology: Local scenario modeling and comparison.
+    links:
+    - label: Preview
+      href: https://akshat4112.github.io/immopilot-de/
+    - label: Source code
+      href: https://github.com/Akshat4112/immopilot-de
+  - id: nettopilot-de
+    name: NettoPilot DE
+    status: Engineering foundation
+    problem: Comparing job offers and salary scenarios involves multiple inputs and assumptions.
+    contribution: Developing a German salary and job-offer comparison tool. The current public preview is the technical foundation,
+      not a completed calculator.
+    technology: React, TypeScript, Vite.
+    links:
+    - label: Preview
+      href: https://akshat4112.github.io/nettopilot-de/
+    - label: Source code
+      href: https://github.com/Akshat4112/nettopilot-de
+  moreTitle: More open-source work
+  more:
+  - label: Machine Learning Case Studies
+    href: https://github.com/Akshat4112/machine-learning-case-studies
+    description: Notebooks on NLP, computer vision and classical ML.
+  - label: Awesome NLP Resources
+    href: https://github.com/Akshat4112/Awesome-NLP-Resources
+    description: A curated NLP reading list.
+  - label: Research Paper Presentations
+    href: https://github.com/Akshat4112/research-paper-presentations
+    description: Slide walkthroughs of research papers.
+  browse: Browse all repositories
+  focus:
+  - LLM & agent architectures
+  - Document AI
+  - Evaluation & grounding
+  - NLP & computer vision
+  researchLabel: Explore more ML research
+  researchLinks:
+  - label: Knowledge-graph-guided diffusion
+    href: /publications/#kggldm
+  - label: Speaker embeddings & diffusion
+    href: /publications/#speakerdiff
+  - label: All research
+    href: /publications/
+de:
+  eyebrow: AUSGEWÄHLTE KI- / ML-ENTWICKLUNG
+  hero: Angewandte KI und Machine Learning, vom Modell bis zum produktiven Einsatz.
+  intro: Ich konzipiere KI-Systeme, die Modelle, Tools, strukturierte Daten und Evaluation mit realen Arbeitsabläufen verbinden.
+    Meine Arbeit umfasst LLM-Agenten, Dokumentenintelligenz, ML-Forschung und zuverlässige Bereitstellung.
+  indexLabel: Zu einem Abschnitt springen
+  enterpriseId: enterprise-ki-plattformen
+  enterpriseTitle: Enterprise-KI-Plattformen
+  enterpriseIntro: Bei additiv verantworte ich die technische Konzeption und Entwicklung wiederverwendbarer, API-basierter
+    KI-Plattformen für regulierte Finanzprozesse. Die folgenden Schwerpunkte beschreiben Architektur und technische Verantwortung.
+  enterprise:
+  - number: '01'
+    title: LLM- und Multi-Agenten-Plattformen
+    scope: KI-Plattformverantwortung
+    description: Konzeption und Entwicklung wiederverwendbarer LLM-Agentenarchitekturen mit Multi-Agenten-Orchestrierung,
+      Toolschnittstellen, konfigurierbaren Workflows, API-Integration und Evaluationsunterstützung.
+    outcome: Teams können KI-Workflows auf einer gemeinsamen Infrastruktur zusammenstellen und bereitstellen, statt den Agenten-Stack
+      neu zu entwickeln.
+    tags:
+    - LLM-Agenten
+    - Tool-Aufrufe
+    - API-Orchestrierung
+  - number: '02'
+    title: Dokumenten-KI und Extraktion
+    scope: Kredit- und Finanzierungsprozesse
+    description: Entwicklung dokumentenintensiver Abläufe mit Dokumentenverarbeitung, strukturierter Extraktion, Quellenbelegen,
+      dokumentübergreifenden Prüfungen und deterministischer Validierung.
+    outcome: Modelle liefern überprüfbare, quellengestützte Informationen für die fachliche Kredit- und Finanzierungsbewertung.
+    tags:
+    - Dokumentenintelligenz
+    - Strukturierte Ausgaben
+    - Quellenbelege
+  - number: '03'
+    title: Multi-Agenten-Reasoning und Evaluation
+    scope: Versicherungsprozesse
+    description: Technische Verantwortung für Multi-Agenten-Dokumentenanalyse. Koordination von Modellausgaben, Vergleichen,
+      Zusammenführung und fachlicher Prüfung; Evaluation mit Referenzdatensätzen und deterministische Prüfungen, wo geeignet.
+    outcome: Ergebnisse sind nachvollziehbar, Unsicherheiten werden markiert und Entscheidungen bleiben bei den Fachleuten.
+    tags:
+    - Multi-Agenten-Systeme
+    - Referenzevaluation
+    - Human-in-the-loop
+  evidenceLabel: Öffentliche Artikel zu diesen technischen Prinzipien
+  evidence:
+  - label: LLM-Agenten (EN)
+    href: /posts/llm-agents/
+  - label: Zuverlässiges RAG (EN)
+    href: /posts/rag-and-llms/
+  - label: LLM-Evaluation (EN)
+    href: /posts/evaluating-llms/
+  featuredEyebrow: ÖFFENTLICHE KI- / ML-PROJEKTE
+  otherEyebrow: ANGEWANDTE ENTWICKLUNG
+  moreEyebrow: RESSOURCEN
+  featuredTitle: Ausgewählte KI- und ML-Projekte
+  featuredIntro: Forschung und öffentlich verfügbare ML-Artefakte mit direkten Verweisen auf Methoden, Datensätze und Publikationen.
+  otherTitle: Angewandte Software & unabhängige Projekte
+  otherIntro: Öffentliche Softwareprojekte zu technischen Grundlagen, lokaler Verarbeitung und Produktentwicklung.
+  fieldLabels:
+    problem: Problem
+    contribution: Mein Beitrag
+    technology: Technologie
+  projects:
+  - id: finplainlm
+    name: FinPlainLM
+    status: Veröffentlichter Datensatz
+    problem: Verständliche Finanztexte erfordern gut lesbare Reformulierungen, die Bedeutung und Zahlen bewahren.
+    contribution: Veröffentlichung englischer SFT- und Präferenzlerndaten zur Reformulierung von Finanztexten. Die Datensatzbeschreibung
+      dokumentiert die Kandidatenbewertung und synthetisch erzeugte abgelehnte Varianten; die faktische Übereinstimmung muss
+      unabhängig geprüft werden.
+    technology: Supervised Fine-Tuning, DPO-Präferenzpaare, Heuristiken für Lesbarkeit und Faktenerhalt.
+    datasetLabel: Öffentlicher Trainingsdatensatz
+    datasetNote: Englisch · CC BY-NC-SA 3.0 (nicht kommerziell)
+    links:
+    - label: Datensatzbeschreibung (EN)
+      href: https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset
+  - id: glyphnet
+    name: GlyphNet
+    status: Publiziert · AAAI AICS 2023
+    problem: Visuell ähnliche Webdomain-Strings lassen sich allein mit Textmerkmalen schwer unterscheiden.
+    contribution: Mitautor einer Studie, die Domain-Strings als Bilder darstellt, ein CNN mit Aufmerksamkeitsmodulen trainiert
+      und einen zugehörigen Bilddatensatz veröffentlicht.
+    technology: Computer Vision, konvolutionelle Netze, kanalbezogene und räumliche Aufmerksamkeit, Bildklassifikation.
+    image: /publications/architecture.png
+    alt: Originale GlyphNet-CNN-Architektur mit Aufmerksamkeitsmodulen
+    links:
+    - label: Publikation (EN)
+      href: /publications/glyphnet/
+    - label: Paper (EN)
+      href: https://arxiv.org/abs/2306.10392
+    - label: Quellcode
+      href: https://github.com/Akshat4112/Glyphnet
+    - label: Datensatz
+      href: https://huggingface.co/datasets/Akshat4112/Glyphnet
+  - id: pdf-tools-mypdfplace
+    name: MyPDFPlace
+    status: Live · Open Source
+    problem: Alltägliche PDF-Aufgaben sollten keinen Upload sensibler Dokumente erfordern.
+    contribution: Entwicklung einer lokal verarbeitenden Browseranwendung und Dokumentation der unabhängigen Prüfung heruntergeladener
+      Ergebnisse.
+    technology: Browserspeicher, PDF-Bibliotheken, Web Worker und Exportprüfungen.
+    image: /projects/pdf-tools-home.jpg
+    alt: MyPDFPlace-Startseite mit PDF-Werkzeugen und Hinweis zur lokalen Verarbeitung
+    architecture: /projects/pdf-tools-local-processing.svg
+    architectureAlt: Originale Architektur der lokalen PDF-Verarbeitung mit Auswahl, Verarbeitung und Download
+    architectureLabel: Architekturdiagramm ansehen
+    architectureSource: Originalabbildung aus dem Repository (EN)
+    links:
+    - label: Live-Anwendung
+      href: https://mypdfplace.de/de/
+    - label: Quellcode
+      href: https://github.com/Akshat4112/pdf-tools
+    - label: Fallstudie zur Exportprüfung (EN)
+      href: /posts/pdf-tools-output-validation/
+  - id: immopilot-de
+    name: ImmoPilot DE
+    status: Öffentliche Entwicklungsvorschau
+    problem: Immobilien- und Finanzierungsszenarien lassen sich schwer konsistent vergleichen.
+    contribution: Entwicklung eines lokal arbeitenden Haushaltsfinanzplaners für Hypotheken, Mieteinnahmen, Cashflow und Eigenkapital
+      anhand gespeicherter Szenarien.
+    technology: Lokale Szenariomodellierung und Vergleich.
+    links:
+    - label: Vorschau
+      href: https://akshat4112.github.io/immopilot-de/
+    - label: Quellcode
+      href: https://github.com/Akshat4112/immopilot-de
+  - id: nettopilot-de
+    name: NettoPilot DE
+    status: Technische Grundlage
+    problem: Der Vergleich von Stellenangeboten und Gehältern erfordert mehrere Eingaben und Annahmen.
+    contribution: Entwicklung eines Werkzeugs für deutsche Gehalts- und Stellenangebotsvergleiche. Die öffentliche Vorschau
+      zeigt die technische Grundlage, keinen fertigen Rechner.
+    technology: React, TypeScript, Vite.
+    links:
+    - label: Vorschau
+      href: https://akshat4112.github.io/nettopilot-de/
+    - label: Quellcode
+      href: https://github.com/Akshat4112/nettopilot-de
+  moreTitle: Weitere Open-Source-Projekte
+  more:
+  - label: Machine Learning Case Studies
+    href: https://github.com/Akshat4112/machine-learning-case-studies
+    description: Notebooks zu NLP, Computer Vision und klassischem maschinellem Lernen.
+  - label: Awesome NLP Resources
+    href: https://github.com/Akshat4112/Awesome-NLP-Resources
+    description: Eine kuratierte NLP-Leseliste.
+  - label: Research Paper Presentations
+    href: https://github.com/Akshat4112/research-paper-presentations
+    description: Folien zu Forschungspapieren.
+  browse: Alle Repositories ansehen
+  focus:
+  - LLM- und Agentenarchitekturen
+  - Dokumenten-KI
+  - Evaluation und Quellenbelege
+  - NLP und Computer Vision
+  researchLabel: Weitere ML-Forschung entdecken
+  researchLinks:
+  - label: Wissensgraph-gesteuerte Diffusion
+    href: /de/publications/#kggldm
+  - label: Sprecher-Embeddings und Diffusion
+    href: /de/publications/#speakerdiff
+  - label: Alle Forschungsarbeiten
+    href: /de/publications/

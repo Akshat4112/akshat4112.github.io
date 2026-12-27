@@ -1,0 +1,89 @@
+{{- define "main" }}
+{{- $copy := index site.Data.work .Lang }}
+<article class="work-showcase">
+  <header class="work-intro">
+    <p class="work-eyebrow">{{ $copy.eyebrow }}</p>
+    <h1>{{ .Title }}<span aria-hidden="true">.</span></h1>
+    <p class="work-lead">{{ $copy.hero }}</p>
+    <p class="work-intro-copy">{{ $copy.intro }}</p>
+    <ul class="work-focus" aria-label="{{ $copy.fieldLabels.technology }}">
+    {{ range $copy.focus }}<li>{{ . }}</li>{{ end }}
+    </ul>
+  </header>
+  <nav class="work-jump" aria-label="{{ $copy.indexLabel }}">
+    <a href="#{{ $copy.enterpriseId }}">{{ $copy.enterpriseTitle }}</a>
+    <a href="#selected-public-projects">{{ $copy.featuredTitle }}</a>
+    <a href="#pdf-tools-mypdfplace">MyPDFPlace</a>
+    <a href="#independent-experiments">{{ $copy.otherTitle }}</a>
+  </nav>
+
+  <div class="post-content work-body">
+    <section class="work-section enterprise-section" aria-labelledby="{{ $copy.enterpriseId }}">
+      <div class="work-section-heading">
+        <p class="work-eyebrow">01 / additiv</p>
+        <h2 id="{{ $copy.enterpriseId }}">{{ $copy.enterpriseTitle }}</h2>
+        <p>{{ $copy.enterpriseIntro }}</p>
+      </div>
+      <div class="enterprise-grid">
+        {{- range $copy.enterprise }}
+        <article class="enterprise-card">
+          <div class="enterprise-card-meta"><span>{{ .number }}</span><span>{{ .scope }}</span></div>
+          <h3>{{ .title }}</h3>
+          <p>{{ .description }}</p>
+          <p class="enterprise-outcome">{{ .outcome }}</p>
+          <ul class="work-tags" aria-label="{{ $copy.fieldLabels.technology }}">
+          {{- range .tags }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        </article>
+        {{- end }}
+      </div>
+      <div class="work-evidence">
+        <p>{{ $copy.evidenceLabel }}</p>
+        <ul>{{ range $copy.evidence }}<li><a href="{{ .href }}" hreflang="en">{{ .label }} ↗</a></li>{{ end }}</ul>
+      </div>
+    </section>
+
+    <section class="work-section" aria-labelledby="selected-public-projects">
+      <div class="work-section-heading">
+        <p class="work-eyebrow">02 / {{ $copy.featuredEyebrow }}</p>
+        <h2 id="selected-public-projects">{{ $copy.featuredTitle }}</h2>
+        <p>{{ $copy.featuredIntro }}</p>
+      </div>
+      <div class="work-project-grid">
+        {{- range first 2 $copy.projects }}
+        {{ partial "work_project.html" (dict "project" . "labels" $copy.fieldLabels "featured" true) }}
+        {{- end }}
+      </div>
+      <div class="work-evidence work-research-links">
+        <p>{{ $copy.researchLabel }}</p>
+        <ul>{{ range $copy.researchLinks }}<li><a href="{{ .href }}">{{ .label }} ↗</a></li>{{ end }}</ul>
+      </div>
+    </section>
+    <section class="work-section" aria-labelledby="independent-experiments">
+      <div class="work-section-heading">
+        <p class="work-eyebrow">03 / {{ $copy.otherEyebrow }}</p>
+        <h2 id="independent-experiments">{{ $copy.otherTitle }}</h2>
+        <p>{{ $copy.otherIntro }}</p>
+      </div>
+      <div class="work-project-grid">
+        {{ partial "work_project.html" (dict "project" (index $copy.projects 2) "labels" $copy.fieldLabels "wide" true) }}
+        {{- range after 3 $copy.projects }}
+        {{ partial "work_project.html" (dict "project" . "labels" $copy.fieldLabels "featured" false) }}
+        {{- end }}
+      </div>
+    </section>
+    <section class="work-section" aria-labelledby="more-open-source-work"{{ if eq .Lang "de" }} id="weitere-open-source-projekte"{{ end }}>
+      <div class="work-section-heading">
+        <p class="work-eyebrow">04 / {{ $copy.moreEyebrow }}</p>
+        <h2 id="more-open-source-work">{{ $copy.moreTitle }}</h2>
+      </div>
+      <ul class="work-resource-list">
+        {{- range $copy.more }}
+        <li><a href="{{ .href }}">{{ .label }} ↗</a><span>{{ .description }}</span></li>
+        {{- end }}
+      </ul>
+      <a class="work-browse" href="https://github.com/Akshat4112?tab=repositories">{{ $copy.browse }} →</a>
+    </section>
+  </div>
+</article>
+{{- end }}

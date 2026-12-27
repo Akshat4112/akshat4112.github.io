@@ -95,10 +95,27 @@ def main() -> None:
         assert any(node.tag == "meta" and node.attrs.get("name") == "robots" and "noindex" in node.attrs.get("content", "") for node in cv.root.descendants())
 
         work = Document(local / "work/index.html").elements("post-content")[0]
-        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"][:4] == [
+        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"] == [
             "enterprise-ki-plattformen" if prefix else "enterprise-ai-platform-engineering",
-            "pdf-tools-mypdfplace", "immopilot-de", "nettopilot-de",
+            "selected-public-projects", "independent-experiments", "more-open-source-work",
         ]
+        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h3" and node.attrs.get("id")] == [
+            "finplainlm", "glyphnet", "pdf-tools-mypdfplace", "immopilot-de", "nettopilot-de",
+        ]
+        assert len([node for node in work.descendants() if node.has_class("enterprise-card")]) == 3
+        assert len([node for node in work.descendants() if node.has_class("work-card")]) == 5
+        assert len([node for node in work.descendants() if node.has_class("work-card-featured")]) == 2
+        workpage = Document(local / "work/index.html")
+        assert hrefs(workpage.elements("work-jump")[0]) == [
+            "#enterprise-ki-plattformen" if prefix else "#enterprise-ai-platform-engineering",
+            "#selected-public-projects", "#pdf-tools-mypdfplace", "#independent-experiments",
+        ]
+        assert workpage.elements("work-architecture")[0].tag == "details"
+        assert len(list(workpage.elements("work-focus")[0].descendants())) >= 4
+        assert len(workpage.elements("work-card-wide")) == 1
+        assert "CC BY-NC-SA 3.0" in work.text()
+        assert "https://github.com/Akshat4112/Glyphnet" in hrefs(work)
+        assert any(node.tag == "img" and node.attrs.get("src") == "/publications/architecture.png" for node in work.descendants())
         public_app = "https://mypdfplace.de/de/" if prefix else "https://mypdfplace.de/"
         assert public_app in hrefs(work)
         assert "https://akshat4112.github.io/pdf-tools/" not in hrefs(work)
