@@ -1,6 +1,5 @@
 en:
   role: AI Engineer
-  location: Stuttgart, Germany
   field: Applied AI
   intro: I build AI systems that make complex work easier to understand, automate and verify. At [additiv](https://additiv.com/),
     I work on reusable agent platforms and document intelligence for regulated financial workflows.
@@ -40,7 +39,6 @@ en:
       link: Read the validation case study
 de:
   role: AI Engineer
-  location: Stuttgart, Deutschland
   field: Angewandte KI
   intro: Ich entwickle KI-Systeme, die komplexe Arbeit verständlicher, leichter automatisierbar und überprüfbar machen. Bei
     [additiv](https://additiv.com/) arbeite ich an wiederverwendbaren Agentenplattformen und Dokumentenintelligenz für regulierte

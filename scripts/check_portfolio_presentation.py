@@ -58,8 +58,8 @@ def main() -> None:
 
         home = Document(local / "index.html")
         assert not home.elements("intro-portrait")
-        assert home.elements("intro-location")[0].text().startswith(
-            "Stuttgart, Deutschland" if prefix else "Stuttgart, Germany"
+        assert home.elements("intro-location")[0].text() == (
+            "Angewandte KI" if prefix else "Applied AI"
         )
         assert "https://additiv.com/" in hrefs(home.elements("intro-opening")[0])
         assert hrefs(home.elements("intro-actions")[0]) == [
