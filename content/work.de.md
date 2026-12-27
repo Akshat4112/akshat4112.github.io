@@ -1,22 +1,32 @@
 ---
 title: "Projekte"
-description: "Open-Source-Anwendungen und öffentliche Datensätze von Akshat Gupta."
+description: "Enterprise-KI-Plattformen, angewandte KI-Forschung und ausgewählte Open-Source-Projekte von Akshat Gupta."
 hideMeta: true
 ShowBreadCrumbs: false
 disableShare: true
 ---
 
-## PDF Tools
+## Enterprise-KI-Plattformen
 
-Ich habe eine Browser-Anwendung zum Organisieren, Lesen und Konvertieren von PDFs entwickelt. Sie verarbeitet ausgewählte Dateien auf dem Gerät. In der Fallstudie beschreibe ich, wie ich die exportierten Dateien im Browser-Workflow unabhängig prüfe.
+Bei additiv verantworte ich die technische Konzeption und Entwicklung wiederverwendbarer, API-basierter KI-Plattformen für regulierte Finanzprozesse. Dazu gehören Plattformarchitektur, Multi-Agenten-Orchestrierung, Dokumentenintelligenz, Integration und produktiver Einsatz.
 
-[PDF Tools öffnen](https://akshat4112.github.io/pdf-tools/) · [Quellcode](https://github.com/Akshat4112/pdf-tools) · [Fallstudie zur Exportprüfung (Englisch)](/posts/pdf-tools-output-validation/)
+- **Plattformverantwortung:** wiederverwendbare Agenten, konfigurierbare Abläufe und Werkzeugintegration für neue Anwendungen auf einer gemeinsamen Plattform.
+- **Angewandte KI:** dokumentenintensive Kredit- und Versicherungsprozesse, die strukturierte Extraktion mit deterministischer Validierung verbinden.
+- **Zuverlässige Systeme:** Quellenbelege, Evaluation mit Referenzdatensätzen und fachliche Prüfung, wenn menschliches Urteilsvermögen erforderlich ist.
+
+Öffentliche technische Beispiele meines Ansatzes finden sich in den Artikeln zu [LLM-Agenten](/posts/llm-agents/), [RAG](/posts/rag-and-llms/) und [LLM-Evaluation](/posts/evaluating-llms/) (Englisch).
+
+## PDF Tools (MyPDFPlace)
+
+Ich habe MyPDFPlace entwickelt, eine Browser-Anwendung zum Organisieren, Lesen und Konvertieren von PDFs. Sie verarbeitet ausgewählte Dateien auf dem Gerät. In der Fallstudie beschreibe ich, wie ich die exportierten Dateien im Browser-Workflow unabhängig prüfe.
+
+[PDF Tools öffnen](https://mypdfplace.de/de/) · [Quellcode](https://github.com/Akshat4112/pdf-tools) · [Fallstudie zur Exportprüfung (Englisch)](/posts/pdf-tools-output-validation/)
 
 ![Startseite von PDF Tools mit Links zu PDF-Werkzeugen und einem Hinweis zur lokalen Verarbeitung](/projects/pdf-tools-home.jpg)
 
 ## ImmoPilot DE
 
-Ich habe einen Rechner entwickelt, mit dem sich Immobilienkauf und Finanzierung in Deutschland vergleichen lassen. Szenarien lassen sich speichern, und verschiedene Tilgungsverläufe können direkt verglichen werden.
+Ich habe einen Rechner entwickelt, mit dem sich Immobilienkauf und Finanzierung in Deutschland vergleichen lassen. Szenarien lassen sich speichern, und verschiedene Tilgungsverläufe können direkt verglichen werden. Die App ist eine öffentlich zugängliche Entwicklungsvorschau.
 
 [ImmoPilot DE öffnen](https://akshat4112.github.io/immopilot-de/) · [Quellcode](https://github.com/Akshat4112/immopilot-de)
 
@@ -32,6 +42,7 @@ Ich habe einen Präferenzdatensatz für verständliche Finanztexte veröffentlic
 
 ## Weitere Open-Source-Projekte
 
+- [Sprecherdiarisierung](https://github.com/Akshat4112/unsupervised-speaker-diarization) — Open-Source-Projekt zur Frage, wer wann gesprochen hat.
 - [Machine Learning Case Studies](https://github.com/Akshat4112/machine-learning-case-studies) — Notebooks zu NLP, Computer Vision und klassischem maschinellem Lernen.
 - [Awesome NLP Resources](https://github.com/Akshat4112/Awesome-NLP-Resources) — Eine kuratierte NLP-Leseliste.
 - [Research Paper Presentations](https://github.com/Akshat4112/research-paper-presentations) — Folien zu Forschungspapern.

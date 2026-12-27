@@ -1,36 +1,81 @@
 en:
-  role: Applied AI engineer · researcher
-  intro: I’m an AI engineer based in Stuttgart. At [additiv](https://additiv.com/), I build multi-agent document workflows for regulated industries, particularly insurance and lending.
-  bio: |-
-    My work takes these systems from early experiments into production—connecting the flexibility of language models with deterministic business rules, and keeping an audit trail of how each workflow reached its outcome.
-
-    Outside work, I build tools around problems I’m curious about. [ImmoPilot DE](https://akshat4112.github.io/immopilot-de/) explores the numbers behind buying, financing, and renting out property in Germany. [PDF Tools](https://akshat4112.github.io/pdf-tools/) brings everyday document tasks into the browser without uploading files. Both are open source: [ImmoPilot code](https://github.com/Akshat4112/immopilot-de) and [PDF Tools code](https://github.com/Akshat4112/pdf-tools). My interest in financial language also led to [FinPlainLM](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset), a dataset for training models to turn dense financial text into plain language.
-
-    Before additiv, I worked on machine learning security at [Validaitor](https://www.validaitor.com/). There, I approached models from the other side: testing where they break, how they respond to adversarial inputs, and whether watermarking can help identify model copies. Alongside that work, my [master’s thesis, KGGLDM](https://www.ki.uni-stuttgart.de/departments/ac/teaching/student-theses/KGGLDM--Knowledge-Graph-Guided-Diffusion-Models-for-advanced-learning/), explored how knowledge graphs could guide diffusion models towards more controllable image generation.
-
-    I completed my M.Sc. in Computational Linguistics at the [University of Stuttgart](https://www.uni-stuttgart.de/en/study/master-programs/computational-linguistics-m.sc./), where I worked across language, speech, and generative modelling. My research included how word meanings vary across time and geography, while [SpeakerDiff](https://github.com/Akshat4112/speaker-diffusion) explored generating speaker representations for voice anonymisation. I continue to share what I learn through [technical writing](/posts/) and collections such as [Awesome NLP Resources](https://github.com/Akshat4112/Awesome-NLP-Resources).
-
-    During that period, I also co-authored [GlyphNet](https://akshat4112.github.io/Glyphnet/), which treats lookalike web-domain detection as a visual recognition problem. The work was accepted at the 2023 [AAAI Workshop](https://aics.site/AICS2023/program.html) on Artificial Intelligence for Cyber Security, and the [paper](https://arxiv.org/abs/2306.10392), [code](https://github.com/Akshat4112/Glyphnet), and [dataset](https://huggingface.co/datasets/Akshat4112/Glyphnet) are publicly available.
-
-    Before moving to Germany, I worked in India at [Quantiphi](https://quantiphi.com/), [Scanta](https://www.linkedin.com/company/scanta), and [Mobile Programming](https://www.mobileprogramming.com/). Those roles took me through machine translation, medical text analysis, and speech processing. I still develop an open-source [speaker diarisation project](https://github.com/Akshat4112/unsupervised-speaker-diarization), continuing that interest in understanding who spoke when.
-  portraitAlt: Portrait of Akshat Gupta
+  role: AI Engineer
   location: Stuttgart, Germany
-  workJump: See my work
+  field: Applied AI
+  intro: I build AI systems that make complex work easier to understand, automate and verify. At [additiv](https://additiv.com/),
+    I work on reusable agent platforms and document intelligence for regulated financial workflows.
+  workJump: Explore my work
+  figure: Fig. 01 / Research map
+  concept: Interactive concept
+  graphTitle: 'Research map: evidence, agents, and evaluation'
+  graphDesc: An illustrative network of three connected clusters, representing evidence, agent systems, and evaluation. This
+    is not a measured dataset or proprietary architecture.
+  explore: Explore the research map
+  idle: Select a research cluster to explore its related work.
+  selected: Selected work & thinking
+  allWriting: All writing
+  topics:
+    evidence:
+      label: Evidence
+      title: Building Reliable RAG Systems
+      href: /posts/rag-and-llms/
+      summary: Document ingestion, retrieval and grounded generation.
+      detail: How do we turn documents into evidence that an AI system can actually use? I explore retrieval and grounded
+        generation here.
+      link: Read the RAG guide
+    agents:
+      label: Agents
+      title: 'LLM Agents: From Model Output to Reliable Action'
+      href: /posts/llm-agents/
+      summary: Tool interfaces, orchestration and dependable execution.
+      detail: 'I’m interested in agent systems that can act reliably: clear tool interfaces, orchestration and controls.'
+      link: Read the agents guide
+    evaluation:
+      label: Evaluation
+      title: 'PDF Tools: Checking the Download, Not Just the Preview'
+      href: /posts/pdf-tools-output-validation/
+      summary: A public engineering case study on independently checking exported files.
+      detail: I care about testing the actual outcome, not just the preview. This public case study looks at independent export
+        validation.
+      link: Read the validation case study
 de:
-  role: Ingenieur für angewandte KI · Forscher
-  intro: Ich bin KI-Ingenieur und lebe in Stuttgart. Bei [additiv](https://additiv.com/) entwickle ich Multi-Agenten-Systeme für dokumentenbasierte Abläufe in regulierten Branchen, vor allem im Versicherungs- und Kreditgeschäft.
-  bio: |-
-    Ich begleite diese Systeme von den ersten Experimenten bis zum produktiven Einsatz. Dabei verbinde ich die Flexibilität von Sprachmodellen mit deterministischen Geschäftsregeln und dokumentiere, wie ein Ablauf zu seinem Ergebnis gekommen ist.
-
-    Neben der Arbeit entwickle ich Werkzeuge für Fragen, die mich selbst beschäftigen. Mit [ImmoPilot DE](https://akshat4112.github.io/immopilot-de/) lassen sich Kauf, Finanzierung und Vermietung von Immobilien in Deutschland durchrechnen. [PDF Tools](https://akshat4112.github.io/pdf-tools/) erledigt alltägliche Aufgaben mit PDFs direkt im Browser, ohne die Dateien hochzuladen. Beide Projekte sind Open Source: [ImmoPilot-Quellcode](https://github.com/Akshat4112/immopilot-de) und [PDF-Tools-Quellcode](https://github.com/Akshat4112/pdf-tools). Aus meinem Interesse an Finanzsprache entstand außerdem [FinPlainLM](https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset), ein Trainingsdatensatz für Modelle, die komplexe Finanztexte verständlicher formulieren.
-
-    Vor additiv habe ich bei [Validaitor](https://www.validaitor.com/) an der Sicherheit von Machine-Learning-Modellen gearbeitet. Dort habe ich Modelle aus der entgegengesetzten Perspektive betrachtet: Wo versagen sie, wie reagieren sie auf gezielt manipulierte Eingaben und lassen sich Modellkopien mit Wasserzeichen erkennen? Parallel dazu habe ich in meiner [Masterarbeit KGGLDM](https://www.ki.uni-stuttgart.de/departments/ac/teaching/student-theses/KGGLDM--Knowledge-Graph-Guided-Diffusion-Models-for-advanced-learning/) untersucht, wie Wissensgraphen Diffusionsmodelle bei der gezielten Bildgenerierung unterstützen können.
-
-    Meinen M.Sc. in Computerlinguistik habe ich an der [Universität Stuttgart](https://www.uni-stuttgart.de/studium/master/computational-linguistics-m.sc./) abgeschlossen. Dort habe ich mich mit Sprache, Sprachverarbeitung und generativen Modellen beschäftigt. Ich habe untersucht, wie sich Wortbedeutungen über Zeit und Regionen verändern. Mit [SpeakerDiff](https://github.com/Akshat4112/speaker-diffusion) habe ich außerdem erprobt, wie sich Sprecherrepräsentationen für die Stimmanonymisierung generieren lassen. Was ich dabei und seitdem lerne, teile ich in [Fachartikeln](/de/posts/) und Sammlungen wie [Awesome NLP Resources](https://github.com/Akshat4112/Awesome-NLP-Resources).
-
-    In dieser Zeit war ich auch Mitautor von [GlyphNet](https://akshat4112.github.io/Glyphnet/). Darin behandeln wir die Erkennung täuschend ähnlicher Domainnamen als Problem der Bilderkennung. Die Arbeit wurde beim [AAAI-Workshop](https://aics.site/AICS2023/program.html) für KI in der Cybersicherheit 2023 angenommen. [Artikel](https://arxiv.org/abs/2306.10392), [Quellcode](https://github.com/Akshat4112/Glyphnet) und [Datensatz](https://huggingface.co/datasets/Akshat4112/Glyphnet) sind öffentlich zugänglich.
-
-    Bevor ich nach Deutschland zog, arbeitete ich in Indien bei [Quantiphi](https://quantiphi.com/), [Scanta](https://www.linkedin.com/company/scanta) und [Mobile Programming](https://www.mobileprogramming.com/). Diese Stationen führten mich von maschineller Übersetzung und medizinischer Textanalyse zur Verarbeitung gesprochener Sprache. Mein Open-Source-Projekt zur [Sprecherdiarisierung](https://github.com/Akshat4112/unsupervised-speaker-diarization) knüpft daran an: Wer hat in einer Aufnahme wann gesprochen?
-  portraitAlt: Porträt von Akshat Gupta
+  role: AI Engineer
   location: Stuttgart, Deutschland
-  workJump: Projekte ansehen
+  field: Angewandte KI
+  intro: Ich entwickle KI-Systeme, die komplexe Arbeit verständlicher, leichter automatisierbar und überprüfbar machen. Bei
+    [additiv](https://additiv.com/) arbeite ich an wiederverwendbaren Agentenplattformen und Dokumentenintelligenz für regulierte
+    Finanzprozesse.
+  workJump: Meine Projekte
+  figure: Abb. 01 / Forschungslandkarte
+  concept: Interaktives Konzept
+  graphTitle: 'Forschungslandkarte: Evidenz, Agenten und Evaluation'
+  graphDesc: 'Illustratives Netzwerk mit drei verbundenen Gruppen: Evidenz, Agentensysteme und Evaluation. Es handelt sich
+    nicht um Messdaten oder eine proprietäre Architektur.'
+  explore: Forschungslandkarte erkunden
+  idle: Wähle ein Forschungsthema, um zugehörige Arbeiten zu entdecken.
+  selected: Ausgewählte Arbeiten & Gedanken
+  allWriting: Alle Artikel
+  topics:
+    evidence:
+      label: Evidenz
+      title: Building Reliable RAG Systems
+      href: /posts/rag-and-llms/
+      summary: Dokumentenverarbeitung, Retrieval und quellengestützte Generierung.
+      detail: Wie werden Dokumente zu Quellenbelegen, die ein KI-System tatsächlich nutzen kann? Hier geht es um Retrieval
+        und quellengestützte Generierung.
+      link: RAG-Leitfaden lesen (EN)
+    agents:
+      label: Agenten
+      title: 'LLM Agents: From Model Output to Reliable Action'
+      href: /posts/llm-agents/
+      summary: Toolschnittstellen, Orchestrierung und zuverlässige Ausführung.
+      detail: 'Mich interessieren Agentensysteme, die zuverlässig handeln: klare Toolschnittstellen, Orchestrierung und Kontrollen.'
+      link: Agenten-Leitfaden lesen (EN)
+    evaluation:
+      label: Evaluation
+      title: 'PDF Tools: Checking the Download, Not Just the Preview'
+      href: /posts/pdf-tools-output-validation/
+      summary: Eine öffentliche technische Fallstudie zur unabhängigen Prüfung exportierter Dateien.
+      detail: Mir ist die Prüfung des tatsächlichen Ergebnisses wichtig, nicht nur der Vorschau. Diese öffentliche Fallstudie
+        untersucht die unabhängige Exportvalidierung.
+      link: Fallstudie zur Validierung lesen (EN)
