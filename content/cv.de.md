@@ -1,9 +1,12 @@
 ---
 title: "Lebenslauf · Akshat Gupta"
-description: "Berufserfahrung, Ausbildung und Kenntnisse"
+description: "Lebenslauf"
 hideMeta: true
 showBreadCrumbs: false
 disableShare: true
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
-{{< career >}}
+Mein aktualisierter Lebenslauf wird hier in Kürze als PDF verfügbar sein.

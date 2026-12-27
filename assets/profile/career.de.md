@@ -1,6 +1,6 @@
 ## Berufserfahrung
 
-**AI Engineer – [additiv](https://www.additiv.com/)** *(Mai 2024–heute · Stuttgart, Deutschland)*
+**AI Engineer – [additiv](https://www.additiv.com/)** *(Mai 2024–heute)*
 
 Ich entwickle KI für dokumentenbasierte Prozesse im Finanz- und Versicherungsbereich.
 

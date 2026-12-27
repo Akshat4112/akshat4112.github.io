@@ -1,9 +1,12 @@
 ---
 title: "CV · Akshat Gupta"
-description: "Experience, education, and skills"
+description: "Curriculum vitae"
 hideMeta: true
 showBreadCrumbs: false
 disableShare: true
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
-{{< career >}}
+My updated CV will be available here as a PDF soon.

@@ -1,6 +1,6 @@
 ## Experience
 
-**AI Engineer — [additiv](https://www.additiv.com/)** *(May 2024 – Present · Stuttgart, Germany)*
+**AI Engineer — [additiv](https://www.additiv.com/)** *(May 2024 – Present)*
 
 I develop AI for document workflows in finance and insurance.
 
