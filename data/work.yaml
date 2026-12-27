@@ -1,0 +1,182 @@
+en:
+  eyebrow: SELECTED ENGINEERING WORK
+  hero: AI systems, from design to production.
+  intro: I build reusable AI platforms and applied AI systems for workflows where reliability, evidence and human judgment matter. My independent projects explore the same principles in public.
+  indexLabel: Jump to a section
+  enterpriseId: enterprise-ai-platform-engineering
+  enterpriseTitle: Enterprise AI platform engineering
+  enterpriseIntro: At additiv, I lead technical design and development of reusable, API-first AI platforms for regulated financial workflows. The following highlights focus on architecture and engineering responsibilities.
+  enterprise:
+    - number: "01"
+      title: Reusable agent platforms
+      scope: Platform ownership
+      description: Designed and developed shared infrastructure for single- and multi-agent workflows, including orchestration, tools, configuration and API integration.
+      outcome: New applications can be built on a common foundation instead of repeatedly rebuilding orchestration and deployment layers.
+      tags: [Agent orchestration, API-first design, Evaluation]
+    - number: "02"
+      title: Lending and credit automation
+      scope: Applied document intelligence
+      description: Built document-heavy workflows combining structured extraction, source-linked evidence, cross-document checks and deterministic validation.
+      outcome: Helps turn complex financial documents into reviewable information for specialist decision-making.
+      tags: [Document AI, Structured extraction, Validation]
+    - number: "03"
+      title: Insurance workflows
+      scope: Multi-agent systems
+      description: Own the technical design of multi-agent workflows that compare complex documents, consolidate findings and prepare reports for specialist review.
+      outcome: Makes comparisons traceable and surfaces uncertain findings for human judgment.
+      tags: [Multi-agent workflows, Evidence grounding, Human review]
+  evidenceLabel: Public writing on these engineering principles
+  evidence:
+    - {label: LLM agents, href: /posts/llm-agents/}
+    - {label: Reliable RAG, href: /posts/rag-and-llms/}
+    - {label: Evaluating LLMs, href: /posts/evaluating-llms/}
+  featuredEyebrow: OPEN SOURCE
+  otherEyebrow: INDEPENDENT
+  moreEyebrow: RESOURCES
+  featuredTitle: Selected public projects
+  featuredIntro: Public implementations, datasets and case studies that show how I approach engineering problems.
+  otherTitle: Independent experiments
+  otherIntro: Smaller products and development previews beyond the core AI work.
+  fieldLabels: {problem: Problem, contribution: My contribution, technology: Technology}
+  projects:
+    - id: pdf-tools-mypdfplace
+      name: MyPDFPlace
+      status: Live · Open source
+      problem: Everyday PDF workflows should not require uploading sensitive documents.
+      contribution: Built a local-processing browser application and documented independent validation of downloaded outputs.
+      technology: Browser memory, PDF libraries, web workers and export checks.
+      image: /projects/pdf-tools-home.jpg
+      alt: MyPDFPlace homepage showing its PDF workflows and local processing statement
+      architecture: /projects/pdf-tools-local-processing.svg
+      architectureAlt: Original local PDF processing architecture showing selection, local processing and download
+      architectureLabel: View architecture diagram
+      architectureSource: Original repository figure
+      links:
+        - {label: Live application, href: "https://mypdfplace.de/"}
+        - {label: Source code, href: "https://github.com/Akshat4112/pdf-tools"}
+        - {label: Export validation case study, href: /posts/pdf-tools-output-validation/}
+    - id: finplainlm
+      name: FinPlainLM
+      status: Published dataset
+      problem: Complex financial language is difficult to understand without a clear, faithful explanation.
+      contribution: Published a preference dataset for financial plain-language explanations, with training splits for supervised fine-tuning and direct preference optimization.
+      technology: SFT and DPO data preparation, preference pairs, structured dataset release.
+      datasetLabel: Public training dataset
+      datasetNote: Supervised fine-tuning and preference optimization splits
+      links:
+        - {label: Dataset card, href: "https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset"}
+    - id: immopilot-de
+      name: ImmoPilot DE
+      status: Public development preview
+      problem: Property and financing scenarios are difficult to compare consistently.
+      contribution: Built a local-first household finance planner for exploring mortgages, rental income, cash flow and equity through saved scenarios.
+      technology: Local scenario modeling and comparison.
+      links:
+        - {label: Preview, href: "https://akshat4112.github.io/immopilot-de/"}
+        - {label: Source code, href: "https://github.com/Akshat4112/immopilot-de"}
+    - id: nettopilot-de
+      name: NettoPilot DE
+      status: Engineering foundation
+      problem: Comparing job offers and salary scenarios involves multiple inputs and assumptions.
+      contribution: Developing a German salary and job-offer comparison tool. The current public preview is the technical foundation, not a completed calculator.
+      technology: React, TypeScript, Vite.
+      links:
+        - {label: Preview, href: "https://akshat4112.github.io/nettopilot-de/"}
+        - {label: Source code, href: "https://github.com/Akshat4112/nettopilot-de"}
+  moreTitle: More open-source work
+  more:
+    - {label: Machine Learning Case Studies, href: "https://github.com/Akshat4112/machine-learning-case-studies", description: "Notebooks on NLP, computer vision and classical ML."}
+    - {label: Awesome NLP Resources, href: "https://github.com/Akshat4112/Awesome-NLP-Resources", description: A curated NLP reading list.}
+    - {label: Research Paper Presentations, href: "https://github.com/Akshat4112/research-paper-presentations", description: Slide walkthroughs of research papers.}
+  browse: Browse all repositories
+de:
+  eyebrow: AUSGEWÄHLTE ENTWICKLUNGSARBEITEN
+  hero: KI-Systeme, vom Entwurf bis zum produktiven Einsatz.
+  intro: Ich entwickle wiederverwendbare KI-Plattformen und angewandte KI-Systeme für Prozesse, bei denen Zuverlässigkeit, Quellenbelege und fachliches Urteilsvermögen wichtig sind. Meine unabhängigen Projekte verfolgen dieselben Prinzipien.
+  indexLabel: Zu einem Abschnitt springen
+  enterpriseId: enterprise-ki-plattformen
+  enterpriseTitle: Enterprise-KI-Plattformen
+  enterpriseIntro: Bei additiv verantworte ich die technische Konzeption und Entwicklung wiederverwendbarer, API-basierter KI-Plattformen für regulierte Finanzprozesse. Die folgenden Schwerpunkte beschreiben Architektur und technische Verantwortung.
+  enterprise:
+    - number: "01"
+      title: Wiederverwendbare Agentenplattformen
+      scope: Plattformverantwortung
+      description: Konzeption und Entwicklung einer gemeinsamen Infrastruktur für Einzel- und Multi-Agenten-Workflows mit Orchestrierung, Tools, Konfiguration und API-Integration.
+      outcome: Neue Anwendungen können auf einer gemeinsamen Grundlage entstehen, ohne Orchestrierung und Bereitstellung jedes Mal neu zu entwickeln.
+      tags: [Agenten-Orchestrierung, API-first, Evaluation]
+    - number: "02"
+      title: Kredit- und Finanzierungsprozesse
+      scope: Angewandte Dokumentenintelligenz
+      description: Entwicklung dokumentenintensiver Abläufe mit strukturierter Extraktion, Quellenbelegen, dokumentübergreifenden Prüfungen und deterministischer Validierung.
+      outcome: Komplexe Finanzdokumente werden zu überprüfbaren Informationen für fachliche Entscheidungen.
+      tags: [Dokumenten-KI, Strukturierte Extraktion, Validierung]
+    - number: "03"
+      title: Versicherungsprozesse
+      scope: Multi-Agenten-Systeme
+      description: Technische Verantwortung für Multi-Agenten-Abläufe, die komplexe Dokumente vergleichen, Erkenntnisse zusammenführen und Berichte zur fachlichen Prüfung vorbereiten.
+      outcome: Vergleiche werden nachvollziehbar und unsichere Erkenntnisse für die menschliche Prüfung sichtbar.
+      tags: [Multi-Agenten-Workflows, Quellenbelege, Fachliche Prüfung]
+  evidenceLabel: Öffentliche Artikel zu diesen technischen Prinzipien
+  evidence:
+    - {label: LLM-Agenten (EN), href: /posts/llm-agents/}
+    - {label: Zuverlässiges RAG (EN), href: /posts/rag-and-llms/}
+    - {label: LLM-Evaluation (EN), href: /posts/evaluating-llms/}
+  featuredEyebrow: OPEN SOURCE
+  otherEyebrow: UNABHÄNGIG
+  moreEyebrow: RESSOURCEN
+  featuredTitle: Ausgewählte öffentliche Projekte
+  featuredIntro: Öffentliche Implementierungen, Datensätze und Fallstudien, die meine technische Arbeitsweise zeigen.
+  otherTitle: Unabhängige Experimente
+  otherIntro: Kleinere Produkte und Entwicklungsvorschauen neben der KI-Arbeit.
+  fieldLabels: {problem: Problem, contribution: Mein Beitrag, technology: Technologie}
+  projects:
+    - id: pdf-tools-mypdfplace
+      name: MyPDFPlace
+      status: Live · Open Source
+      problem: Alltägliche PDF-Aufgaben sollten keinen Upload sensibler Dokumente erfordern.
+      contribution: Entwicklung einer lokal verarbeitenden Browseranwendung und Dokumentation der unabhängigen Prüfung heruntergeladener Ergebnisse.
+      technology: Browserspeicher, PDF-Bibliotheken, Web Worker und Exportprüfungen.
+      image: /projects/pdf-tools-home.jpg
+      alt: MyPDFPlace-Startseite mit PDF-Werkzeugen und Hinweis zur lokalen Verarbeitung
+      architecture: /projects/pdf-tools-local-processing.svg
+      architectureAlt: Originale Architektur der lokalen PDF-Verarbeitung mit Auswahl, Verarbeitung und Download
+      architectureLabel: Architekturdiagramm ansehen
+      architectureSource: Originalabbildung aus dem Repository (EN)
+      links:
+        - {label: Live-Anwendung, href: "https://mypdfplace.de/de/"}
+        - {label: Quellcode, href: "https://github.com/Akshat4112/pdf-tools"}
+        - {label: Fallstudie zur Exportprüfung (EN), href: /posts/pdf-tools-output-validation/}
+    - id: finplainlm
+      name: FinPlainLM
+      status: Veröffentlichter Datensatz
+      problem: Komplexe Finanzsprache ist ohne verständliche, inhaltlich verlässliche Erklärungen schwer zugänglich.
+      contribution: Veröffentlichung eines Präferenzdatensatzes für verständliche Finanztexte mit Trainingssplits für Supervised Fine-Tuning und Direct Preference Optimization.
+      technology: SFT- und DPO-Datenaufbereitung, Präferenzpaare, strukturierter Datensatz.
+      datasetLabel: Öffentlicher Trainingsdatensatz
+      datasetNote: Datensplits für Supervised Fine-Tuning und Präferenzoptimierung
+      links:
+        - {label: Datensatzbeschreibung (EN), href: "https://huggingface.co/datasets/Akshat4112/finplainlm-dpo-dataset"}
+    - id: immopilot-de
+      name: ImmoPilot DE
+      status: Öffentliche Entwicklungsvorschau
+      problem: Immobilien- und Finanzierungsszenarien lassen sich schwer konsistent vergleichen.
+      contribution: Entwicklung eines lokal arbeitenden Haushaltsfinanzplaners für Hypotheken, Mieteinnahmen, Cashflow und Eigenkapital anhand gespeicherter Szenarien.
+      technology: Lokale Szenariomodellierung und Vergleich.
+      links:
+        - {label: Vorschau, href: "https://akshat4112.github.io/immopilot-de/"}
+        - {label: Quellcode, href: "https://github.com/Akshat4112/immopilot-de"}
+    - id: nettopilot-de
+      name: NettoPilot DE
+      status: Technische Grundlage
+      problem: Der Vergleich von Stellenangeboten und Gehältern erfordert mehrere Eingaben und Annahmen.
+      contribution: Entwicklung eines Werkzeugs für deutsche Gehalts- und Stellenangebotsvergleiche. Die öffentliche Vorschau zeigt die technische Grundlage, keinen fertigen Rechner.
+      technology: React, TypeScript, Vite.
+      links:
+        - {label: Vorschau, href: "https://akshat4112.github.io/nettopilot-de/"}
+        - {label: Quellcode, href: "https://github.com/Akshat4112/nettopilot-de"}
+  moreTitle: Weitere Open-Source-Projekte
+  more:
+    - {label: Machine Learning Case Studies, href: "https://github.com/Akshat4112/machine-learning-case-studies", description: "Notebooks zu NLP, Computer Vision und klassischem maschinellem Lernen."}
+    - {label: Awesome NLP Resources, href: "https://github.com/Akshat4112/Awesome-NLP-Resources", description: Eine kuratierte NLP-Leseliste.}
+    - {label: Research Paper Presentations, href: "https://github.com/Akshat4112/research-paper-presentations", description: Folien zu Forschungspapieren.}
+  browse: Alle Repositories ansehen

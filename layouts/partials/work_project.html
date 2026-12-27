@@ -1,0 +1,36 @@
+{{- $project := .project -}}
+{{- $labels := .labels -}}
+<article class="work-card{{ if .featured }} work-card-featured{{ end }}" aria-labelledby="{{ $project.id }}">
+  <div class="work-card-title">
+    <p class="work-status">{{ $project.status }}</p>
+    <h3 id="{{ $project.id }}">{{ $project.name }}</h3>
+  </div>
+  {{- if $project.image }}
+  <figure class="work-card-visual">
+    <img src="{{ $project.image }}" alt="{{ $project.alt }}" loading="lazy">
+  </figure>
+  {{- else if $project.datasetLabel }}
+  <div class="work-card-visual work-dataset-visual" aria-label="{{ $project.datasetLabel }}">
+    <span class="work-eyebrow">{{ $project.datasetLabel }}</span>
+    <div><span>SFT</span><span aria-hidden="true">/</span><span>DPO</span></div>
+    <p>{{ $project.datasetNote }}</p>
+  </div>
+  {{- end }}
+  <dl class="work-card-details">
+    <dt>{{ $labels.problem }}</dt><dd>{{ $project.problem }}</dd>
+    <dt>{{ $labels.contribution }}</dt><dd>{{ $project.contribution }}</dd>
+    <dt>{{ $labels.technology }}</dt><dd>{{ $project.technology }}</dd>
+  </dl>
+  <ul class="work-card-links">
+    {{- range $project.links }}
+    <li><a href="{{ .href }}">{{ .label }} ↗</a></li>
+    {{- end }}
+  </ul>
+  {{- if $project.architecture }}
+  <details class="work-architecture">
+    <summary>{{ $project.architectureLabel }}</summary>
+    <img src="{{ $project.architecture }}" alt="{{ $project.architectureAlt }}" loading="lazy">
+    <a href="https://github.com/Akshat4112/pdf-tools/blob/main/docs/architecture/local-processing-overview.svg">{{ $project.architectureSource }} ↗</a>
+  </details>
+  {{- end }}
+</article>

@@ -95,10 +95,22 @@ def main() -> None:
         assert any(node.tag == "meta" and node.attrs.get("name") == "robots" and "noindex" in node.attrs.get("content", "") for node in cv.root.descendants())
 
         work = Document(local / "work/index.html").elements("post-content")[0]
-        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"][:4] == [
+        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h2"] == [
             "enterprise-ki-plattformen" if prefix else "enterprise-ai-platform-engineering",
-            "pdf-tools-mypdfplace", "immopilot-de", "nettopilot-de",
+            "selected-public-projects", "independent-experiments", "more-open-source-work",
         ]
+        assert [node.attrs.get("id") for node in work.descendants() if node.tag == "h3" and node.attrs.get("id")] == [
+            "pdf-tools-mypdfplace", "finplainlm", "immopilot-de", "nettopilot-de",
+        ]
+        assert len([node for node in work.descendants() if node.has_class("enterprise-card")]) == 3
+        assert len([node for node in work.descendants() if node.has_class("work-card")]) == 4
+        assert len([node for node in work.descendants() if node.has_class("work-card-featured")]) == 2
+        workpage = Document(local / "work/index.html")
+        assert hrefs(workpage.elements("work-jump")[0]) == [
+            "#enterprise-ki-plattformen" if prefix else "#enterprise-ai-platform-engineering",
+            "#pdf-tools-mypdfplace", "#finplainlm", "#independent-experiments",
+        ]
+        assert workpage.elements("work-architecture")[0].tag == "details"
         public_app = "https://mypdfplace.de/de/" if prefix else "https://mypdfplace.de/"
         assert public_app in hrefs(work)
         assert "https://akshat4112.github.io/pdf-tools/" not in hrefs(work)
