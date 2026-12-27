@@ -76,6 +76,13 @@ markup:
 params:
   author: "Akshat Gupta"
   cvPdfUrl: "" # Set to the owner-approved public PDF URL when available.
+  assets:
+    # Versioned URLs prevent browsers from reusing the previous favicon.
+    favicon: /brand/orbit-v1.ico
+    favicon16x16: /brand/orbit-v1-16.png
+    favicon32x32: /brand/orbit-v1-32.png
+    apple_touch_icon: /brand/orbit-v1-touch.png
+    safari_pinned_tab: /brand/orbit-v1-mask.svg
   defaultTheme: auto
   env: production
   social:
